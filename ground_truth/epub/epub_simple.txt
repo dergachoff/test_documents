@@ -15,7 +15,7 @@ Tests for optional Reading System functionality are preceded by the label: [OPTI
 2. Performing the test
 Each test includes a description of its purpose followed by the actual test statement, which can always be evaluated to true or false. These statements typically have the form: "If [some condition], the test passes".
 3. Scoring in the results form
-@@@TODO provide info on where to get the results form
+The results form is not included in this fixture.
 Table of Contents
 Front page
 Table of Contents
