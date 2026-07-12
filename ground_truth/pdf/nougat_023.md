@@ -28,9 +28,9 @@ Future of PFKEY in the kernel
 
 - PFKEY is buggy
 - Google syscall fuzzer reports more and more (security related) bugs
-- No active development since more than 10 years
+- No active development since more that 10 years
 - Do we still need to support PFKEY, and if yes how long?
-- What do we need to do to be able to remove PFKEY from the kernel?
+- What do we need to do to be able to remove PKKEY from the kernel?
 - How do we handle the PFKEY bug reports until we can remove it?
 
 Discussion topics, Linux IPsec Workshop
@@ -41,9 +41,9 @@ Future of PFKEY in the kernel
 
 - PFKEY is buggy
 - Google syscall fuzzer reports more and more (security related) bugs
-- No active development since more than 10 years
+- No active development since more that 10 years
 - Do we still need to support PFKEY, and if yes how long?
-- What do we need to do to be able to remove PFKEY from the kernel?
+- What do we need to do to be able to remove PKKEY from the kernel?
 - How do we handle the PFKEY bug reports until we can remove it?
 
 Discussion topics, Linux IPsec Workshop
@@ -54,9 +54,9 @@ Future of PFKEY in the kernel
 
 - PFKEY is buggy
 - Google syscall fuzzer reports more and more (security related) bugs
-- No active development since more than 10 years
+- No active development since more that 10 years
 - Do we still need to support PFKEY, and if yes how long?
-- What do we need to do to be able to remove PFKEY from the kernel?
+- What do we need to do to be able to remove PKKEY from the kernel?
 - How do we handle the PFKEY bug reports until we can remove it?
 
 Discussion topics, Linux IPsec Workshop
@@ -67,9 +67,9 @@ Future of PFKEY in the kernel
 
 - PFKEY is buggy
 - Google syscall fuzzer reports more and more (security related) bugs
-- No active development since more than 10 years
+- No active development since more that 10 years
 - Do we still need to support PFKEY, and if yes how long?
-- What do we need to do to be able to remove PFKEY from the kernel?
+- What do we need to do to be able to remove PKKEY from the kernel?
 - How do we handle the PFKEY bug reports until we can remove it?
 
 Discussion topics, Linux IPsec Workshop
@@ -80,9 +80,9 @@ Future of PFKEY in the kernel
 
 - PFKEY is buggy
 - Google syscall fuzzer reports more and more (security related) bugs
-- No active development since more than 10 years
+- No active development since more that 10 years
 - Do we still need to support PFKEY, and if yes how long?
-- What do we need to do to be able to remove PFKEY from the kernel?
+- What do we need to do to be able to remove PKKEY from the kernel?
 - How do we handle the PFKEY bug reports until we can remove it?
 
 Discussion topics, Linux IPsec Workshop
@@ -93,9 +93,9 @@ Future of PFKEY in the kernel
 
 - PFKEY is buggy
 - Google syscall fuzzer reports more and more (security related) bugs
-- No active development since more than 10 years
+- No active development since more that 10 years
 - Do we still need to support PFKEY, and if yes how long?
-- What do we need to do to be able to remove PFKEY from the kernel?
+- What do we need to do to be able to remove PKKEY from the kernel?
 - How do we handle the PFKEY bug reports until we can remove it?
 
 Discussion topics, Linux IPsec Workshop
@@ -106,9 +106,9 @@ Future of PFKEY in the kernel
 
 - PFKEY is buggy
 - Google syscall fuzzer reports more and more (security related) bugs
-- No active development since more than 10 years
+- No active development since more that 10 years
 - Do we still need to support PFKEY, and if yes how long?
-- What do we need to do to be able to remove PFKEY from the kernel?
+- What do we need to do to be able to remove PKKEY from the kernel?
 - How do we handle the PFKEY bug reports until we can remove it?
 
 Discussion topics, Linux IPsec Workshop
@@ -119,9 +119,9 @@ Configurable system policy default (allow/drop)
 
 - The current default behaviour is to allow traffic if there is no matching policy
 - A patch that make the default configurable (allow/drop) exists
-- Each direction can be configured separately (input/output/forward)
+- Each direction can be configured sepatately (input/output/forward)
 - When default is block, we need allow policies for all packet flows we accept
-- Would this be useful for the userspace?
+- Would this be usefull for the userspace?
 
 Discussion topics, Linux IPsec Workshop
 
@@ -131,9 +131,9 @@ Configurable system policy default (allow/drop)
 
 - The current default behaviour is to allow traffic if there is no matching policy
 - A patch that make the default configurable (allow/drop) exists
-- Each direction can be configured separately (input/output/forward)
+- Each direction can be configured sepatately (input/output/forward)
 - When default is block, we need allow policies for all packet flows we accept
-- Would this be useful for the userspace?
+- Would this be usefull for the userspace?
 
 Discussion topics, Linux IPsec Workshop
 
@@ -143,9 +143,9 @@ Configurable system policy default (allow/drop)
 
 - The current default behaviour is to allow traffic if there is no matching policy
 - A patch that make the default configurable (allow/drop) exists
-- Each direction can be configured separately (input/output/forward)
+- Each direction can be configured sepatately (input/output/forward)
 - When default is block, we need allow policies for all packet flows we accept
-- Would this be useful for the userspace?
+- Would this be usefull for the userspace?
 
 Discussion topics, Linux IPsec Workshop
 
@@ -155,9 +155,9 @@ Configurable system policy default (allow/drop)
 
 - The current default behaviour is to allow traffic if there is no matching policy
 - A patch that make the default configurable (allow/drop) exists
-- Each direction can be configured separately (input/output/forward)
+- Each direction can be configured sepatately (input/output/forward)
 - When default is block, we need allow policies for all packet flows we accept
-- Would this be useful for the userspace?
+- Would this be usefull for the userspace?
 
 Discussion topics, Linux IPsec Workshop
 
@@ -167,9 +167,9 @@ Configurable system policy default (allow/drop)
 
 - The current default behaviour is to allow traffic if there is no matching policy
 - A patch that make the default configurable (allow/drop) exists
-- Each direction can be configured separately (input/output/forward)
+- Each direction can be configured sepatately (input/output/forward)
 - When default is block, we need allow policies for all packet flows we accept
-- Would this be useful for the userspace?
+- Would this be usefull for the userspace?
 
 Discussion topics, Linux IPsec Workshop
 
@@ -179,9 +179,9 @@ Configurable system policy default (allow/drop)
 
 - The current default behaviour is to allow traffic if there is no matching policy
 - A patch that make the default configurable (allow/drop) exists
-- Each direction can be configured separately (input/output/forward)
+- Each direction can be configured sepatately (input/output/forward)
 - When default is block, we need allow policies for all packet flows we accept
-- Would this be useful for the userspace?
+- Would this be usefull for the userspace?
 
 Discussion topics, Linux IPsec Workshop
 

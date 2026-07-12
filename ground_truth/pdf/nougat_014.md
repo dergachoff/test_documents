@@ -2376,11 +2376,11 @@ Exhibit 23.2
 
 JLKZ CPA LLP 吉伟注册会计师事务所
 
-吉林省吉林省吉林市
+會計 稅務 認證 審計
 
-Accounting for Primary loan
+Accounting Tax Advisory Audit
 
-13620 38th Ave Ste 10H, Flushing, NY 11354 US Tel: +1-347-871-1768 中国：+86-185-8360-2380 http://www.jikzcpa.com
+13620 38th Ave Ste 10H, Flushing, NY 11354 US Tel:+1-347-871-1768 中国：+86-185-8360-2380 http://www.jlkzcpa.com
 
 # CONSENT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM
 
