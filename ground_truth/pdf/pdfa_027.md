@@ -1,6 +1,6 @@
 Journal of Rajasthan Academy of Physical Sciences
 ISSN: 0972-6306; URL: http://raops.org.in
-Vol.19, No.3&amp;4, July-December, 2020, 259-266
+Vol.19, No.3&4, July-December, 2020, 259-266
 
 # STIFF FLUID COSMOLOGICAL MODEL WITH C-FIELD IN LOCALLY ROTATIONALLY SYMMETRIC BIANCHI TYPE-I SPACE TIME
 
@@ -65,7 +65,7 @@ where the metric potential A and B are function of t alone and $\sqrt{-g} = \mat
 Einstein modified field equation by introduction of C-field are given by Hoyle and Narlikar as
 
 $$
-R_i^j - \frac{1}{2} R g_i^j = -8\pi G \begin{bmatrix} T_i^j &amp; + &amp; T_i^j \\ (m) &amp; &amp; (c) \end{bmatrix} \tag{2}
+R_i^j - \frac{1}{2} R g_i^j = -8\pi G \begin{bmatrix} T_i^j & + & T_i^j \\ (m) & & (c) \end{bmatrix} \tag{2}
 $$
 
 The energy momentum tensor $\frac{T_i^j}{m}$ for perfect fluid and $\frac{T_i^j}{c}$ for Creation field are given by Hoyle and Narlikar [8] as
@@ -78,7 +78,7 @@ $$
 \frac{T_i^j}{c} = -f \left(C_i C^j - \frac{1}{2} g_i^j C^\alpha C_\alpha\right) \tag{4}
 $$
 
-where $f &gt; 0$ is the coupling constant between matter and creation field and $C_i = \frac{\mathrm{dC}}{\mathrm{d}x^i}$.
+where $f > 0$ is the coupling constant between matter and creation field and $C_i = \frac{\mathrm{dC}}{\mathrm{d}x^i}$.
 
 Atul Tyagi, Jaipal Singh and Gajendra Pal Singh
 
@@ -252,7 +252,7 @@ $$
 
 ## 5. Conclusion and Discussion
 
-The scale factor $\mathbf{R}$ increases with time. The deceleration parameter $q &gt; 0$ , hence the model (22) represents decelerating universe. The density and pressure decrease as time increases. The model (22) passes through a singular state at $t = -\mathrm{K} / \mathrm{L}$ , this is explained as Creation exists all the time, so there is a big crunch between $t = -\mathrm{K} / \mathrm{L}$ to $\infty$ and Creation is going on from $t = -\mathrm{K} / \mathrm{L}$ to $\infty$ . During this period the model exists. Since at $t \to \infty$ , $\frac{\sigma}{\theta}$ is constant, therefore model (22) does not approach to isotropy at late time. Since $\theta \neq \infty$ at $t = 0$ , hence model (22) is free from initial singularity.
+The scale factor $\mathbf{R}$ increases with time. The deceleration parameter $q > 0$ , hence the model (22) represents decelerating universe. The density and pressure decrease as time increases. The model (22) passes through a singular state at $t = -\mathrm{K} / \mathrm{L}$ , this is explained as Creation exists all the time, so there is a big crunch between $t = -\mathrm{K} / \mathrm{L}$ to $\infty$ and Creation is going on from $t = -\mathrm{K} / \mathrm{L}$ to $\infty$ . During this period the model exists. Since at $t \to \infty$ , $\frac{\sigma}{\theta}$ is constant, therefore model (22) does not approach to isotropy at late time. Since $\theta \neq \infty$ at $t = 0$ , hence model (22) is free from initial singularity.
 
 Stiff Fluid Cosmological Model with C-Field in... 265
 
@@ -317,5 +317,3 @@ Atul Tyagi, Jaipal Singh and Gajendra Pal Singh
 [20] Wesson, P.S. (1978). An Exact Solution to Einstein's Equation with a Stiff Equation of State, J. Maths, Phys., 19, 2283.
 
 [21] Zel'dovich, Ya. B. (1970). Anisotropy of the microwave background in the inflationary cosmology. Mon. Not. R. Astron. Soc. 160.
-
-“哈，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，你是个小伙子，

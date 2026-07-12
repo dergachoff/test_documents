@@ -20,7 +20,7 @@ Before most approaches to marriage in the 10s (linking in China groundbreaking c
 
 ## Love Must Be Tough: Keep Steps for Marriages in China by...
 
-Love Must Be Tough: Keep Steps for Marriages in China by phone (C. Babson, Reprinted / Blowin &amp; Babin!! You've forgiven a thousand times. You've lent even backwards to make your partner feel loved and accepted. But the only reward for your loyalty has been
+Love Must Be Tough: Keep Steps for Marriages in China by phone (C. Babson, Reprinted / Blowin & Babin!! You've forgiven a thousand times. You've lent even backwards to make your partner feel loved and accepted. But the only reward for your loyalty has been
 
 ## Love Must Be Tough: Keep Steps for Marriages in China by...
 

@@ -113,7 +113,7 @@ Future of PFKEY in the kernel
 
 Discussion topics, Linux IPsec Workshop
 
-—Configurable system policy default (allow/drop)
+Configurable system policy default (allow/drop)
 
 # Configurable system policy default (allow/drop)
 
@@ -125,7 +125,7 @@ Discussion topics, Linux IPsec Workshop
 
 Discussion topics, Linux IPsec Workshop
 
-—Configurable system policy default (allow/drop)
+Configurable system policy default (allow/drop)
 
 # Configurable system policy default (allow/drop)
 
@@ -137,7 +137,7 @@ Discussion topics, Linux IPsec Workshop
 
 Discussion topics, Linux IPsec Workshop
 
-—Configurable system policy default (allow/drop)
+Configurable system policy default (allow/drop)
 
 # Configurable system policy default (allow/drop)
 
@@ -149,7 +149,7 @@ Discussion topics, Linux IPsec Workshop
 
 Discussion topics, Linux IPsec Workshop
 
-—Configurable system policy default (allow/drop)
+Configurable system policy default (allow/drop)
 
 # Configurable system policy default (allow/drop)
 
@@ -161,7 +161,7 @@ Discussion topics, Linux IPsec Workshop
 
 Discussion topics, Linux IPsec Workshop
 
-—Configurable system policy default (allow/drop)
+Configurable system policy default (allow/drop)
 
 # Configurable system policy default (allow/drop)
 
@@ -173,7 +173,7 @@ Discussion topics, Linux IPsec Workshop
 
 Discussion topics, Linux IPsec Workshop
 
-—Configurable system policy default (allow/drop)
+Configurable system policy default (allow/drop)
 
 # Configurable system policy default (allow/drop)
 

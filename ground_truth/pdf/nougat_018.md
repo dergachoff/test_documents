@@ -30,7 +30,7 @@ psk
 | 22                   | POL 1944    | Gabriela Czapska   | K      | 14               | KS SPÓJNIA WARSZAWA             | 3      | 91,0   | 5        | 2    | 3   | 4   | 7   | 7   | 14    | 3     | (54)   |
 
 powered by
-RailingNet
+SailingNet
 
 | Sail Number | Helm      | Gender                   | Age (by vintage) | Club | Cat. F                              | Scores | Q1    | Q2       | Q3    | Q4   | Q5  | Q6    | Q7    | Q8    | F9    | F10      |
 | ----------- | --------- | ------------------------ | ---------------- | ---- | ----------------------------------- | ------ | ----- | -------- | ----- | ---- | --- | ----- | ----- | ----- | ----- | -------- |

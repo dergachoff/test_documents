@@ -41,7 +41,7 @@ Date: **\*\***\_\_\_**\*\*** Staff initials: \***\*\_\_\_\*\***
 
 # PARTICIPANT'S INFORMATION
 
-Name: **\*\***\*\***\*\***\*\***\*\***\*\***\*\***\_**\*\***\*\***\*\***\*\***\*\***\*\***\*\*** Date of birth: **\*\***\_\_\_**\*\*** Gender: Male ☐ Female ☐
+Name: **\*\***\*\***\*\***\*\***\*\***\*\***\*\***\_**\*\***\*\***\*\***\*\***\*\***\*\***\*\*** Date of birth: **\*\***\_\_\_**\*\*** Gender: Male Female
 
 Child's cell number (if applicable): **\*\***\*\***\*\***\*\***\*\***\*\***\*\***\_**\*\***\*\***\*\***\*\***\*\***\*\***\*\***
 
@@ -90,7 +90,7 @@ Credit card number: **\*\***\*\***\*\***\*\***\*\***\*\***\*\***\_**\*\***\*\***
 NOW SIGN THE WAIVER
 ON THE BACK →
 
-# RELEASE OF LIABILITY &amp; ASSUMPTION OF RISK AGREEMENT
+# RELEASE OF LIABILITY & ASSUMPTION OF RISK AGREEMENT
 
 I understand and acknowledge that this is an agreement between myself and the auspices of the Little Rock Athletic Centers, LLC, dba Little Rock Athletic Club, Little Rock Racquet Club, North Little Rock Athletic Club and Downtown Athletic Club (collectively referred to as LRAC). I further acknowledge that I have the ability to read and have been provided the opportunity to read this agreement before signing.
 

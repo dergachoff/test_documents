@@ -22,7 +22,7 @@ We will need the following standard DP mechanisms.
 
 **Proposition A.1** (The Laplace Mechanism (Dwork et al., 2006)). Suppose $f: \mathcal{D} \to \mathbb{R}^k$ is a function with $\ell_1$ sensitivity $\Delta_1$. For any $\varepsilon \geq 0$, the Laplace mechanism $M(x) = f(x) + (Y_1, Y_2, \ldots, Y_k)$ is $(\varepsilon, 0)$-DP when $Y_1, Y_2, \ldots, Y_k$ are i.i.d. random variables drawn from $\mathrm{Lap}(0, \Delta_1 / \varepsilon)$.
 
-**Proposition A.2** (Gaussian Mechanism (Balle &amp; Wang, 2018)). Suppose $f: \mathcal{D} \to \mathbb{R}^d$ is a function with $\ell_2$-sensitivity $\Delta_2$. For any $\varepsilon \geq 0$ and $\delta \in [0,1]$, the Gaussian mechanism $M(x) = f(x) + Z$ with $Z \sim \mathcal{N}(0, \sigma^2 I)$ is $(\varepsilon, \delta)$-DP if and only if
+**Proposition A.2** (Gaussian Mechanism (Balle & Wang, 2018)). Suppose $f: \mathcal{D} \to \mathbb{R}^d$ is a function with $\ell_2$-sensitivity $\Delta_2$. For any $\varepsilon \geq 0$ and $\delta \in [0,1]$, the Gaussian mechanism $M(x) = f(x) + Z$ with $Z \sim \mathcal{N}(0, \sigma^2 I)$ is $(\varepsilon, \delta)$-DP if and only if
 
 $$
 \Phi \left(\frac{\Delta_2}{2\sigma} - \frac{\varepsilon\sigma}{\Delta_2}\right) - e^{\varepsilon} \Phi \left(- \frac{\Delta_2}{2\sigma} - \frac{\varepsilon\sigma}{\Delta_2}\right) \leq \delta
@@ -150,7 +150,7 @@ Differentially Private Set Union: Supplementary Materials
 
 $$
 \begin{array}{l}
-P (\bar {E}) = \Pr [ \exists u \in T \mid \bar {H} _ {1} [ u ] &gt; \rho_ {\text {G a u s s}} ] \\
+P (\bar {E}) = \Pr [ \exists u \in T \mid \bar {H} _ {1} [ u ] > \rho_ {\text {G a u s s}} ] \\
 = 1 - \Pr [ \forall u \in T \tilde {H} _ {1} [ u ] \leq \rho_ {\text {G a u s s}} ] \\
 = 1 - \prod_ {u \in T} \Pr [ \bar {H} _ {1} [ u ] \leq \rho_ {\text {G a u s s}} ] \\
 = 1 - \prod_ {u \in T} \Pr \left[ H _ {1} [ u ] + X _ {u} \leq \rho_ {\text {G a u s s}} \right] \\
@@ -198,9 +198,9 @@ Proof. Proof of Theorem B.2 is extremely similar to the proof of Theorem 4.1. Th
 ## C. Proof of Lemma 4.1
 
 ![img-0.jpeg](img-0.jpeg)
-Figure 1. Geometric explanation of Lemma 4.1 when $|AB|, |AC| &gt; 1$ .
+Figure 1. Geometric explanation of Lemma 4.1 when $|AB|, |AC| > 1$ .
 
-Proof of Lemma 4.1. Let us first assume that both $|AB|, |AC| &gt; 1$ . Let $\theta$ be the angle at $A$ and let $|AB'| = x, |AC'| = y$ as shown in Figure 1. Then by the cosine formula,
+Proof of Lemma 4.1. Let us first assume that both $|AB|, |AC| > 1$ . Let $\theta$ be the angle at $A$ and let $|AB'| = x, |AC'| = y$ as shown in Figure 1. Then by the cosine formula,
 
 $$
 \begin{array}{l}
@@ -215,17 +215,17 @@ $$
 If $|AB|, |AC| \leq 1$ , then $B' = C' = A$ and then the
 
 ![img-1.jpeg](img-1.jpeg)
-Figure 2. Geometric explanation of Lemma 4.1 when $|AB| &gt; 1, |AC| \leq 1$ .
+Figure 2. Geometric explanation of Lemma 4.1 when $|AB| > 1, |AC| \leq 1$ .
 
 Differentially Private Set Union: Supplementary Materials
 
-claim is trivially true. Suppose $|AB| &gt; 1, |AC| \leq 1$ . Now $C' = A$ . Let $|AB'| = x, |AC| = z \leq 1$ and $\theta$ be the angle at $A$ as shown in Figure 2. Then by the cosine formula,
+claim is trivially true. Suppose $|AB| > 1, |AC| \leq 1$ . Now $C' = A$ . Let $|AB'| = x, |AC| = z \leq 1$ and $\theta$ be the angle at $A$ as shown in Figure 2. Then by the cosine formula,
 
 $$
 \begin{array}{l} \left| B C \right| ^ {2} = \left| A B \right| ^ {2} + \left| A C \right| ^ {2} - 2 \left| A B \right| \left| A C \right| \cos \theta \\ = (x + 1) ^ {2} + z ^ {2} - 2 (x + 1) z \cos \theta \\ = x ^ {2} + 2 x (1 - z \cos \theta) + (z - \cos \theta) ^ {2} + (1 - \cos^ {2} \theta) \\ \geq x ^ {2} = \left| A B ^ {\prime} \right| ^ {2} = \left| B ^ {\prime} C ^ {\prime} \right| ^ {2}. \\ (0 \leq z \leq 1, | \cos \theta | \leq 1) \\ \end{array}
 $$
 
-By symmetry, the claim is also true when $|AC| &gt; 1, |AB| \leq 1$ .
+By symmetry, the claim is also true when $|AC| > 1, |AB| \leq 1$ .
 
 # D. Privacy analysis of Weighted Laplace and Gaussian Algorithms
 
@@ -300,7 +300,7 @@ $G = \{\}$ // Empty dictionary
 
 for $u\in W$ do
 
-if $H[u] &lt; \Gamma$ then
+if $H[u] < \Gamma$ then
 
 // Gap to cutoff for items below cutoff $\Gamma$
 
@@ -340,14 +340,14 @@ Suppose there are $N$ user let $u_{1}$ and $u_{2}$ be two items in the universe.
 
 Differentially Private Set Union: Supplementary Materials
 
-$i$ 's contribution as $H^{(i)}[u]$ . Suppose user $i$ has only item $u_{1}$ while users $i + 1, i + 2, \ldots, N$ have both items. Let $H_{1}$ be the histogram generated with all $\mathbf{N}$ users while $H_{2}$ be the histogram generated without user $i$ . Let $\Delta_0 = 2$ and $H^{(i - 1)}[u_1] &lt; H^{(i - 1)}[u_2] &lt; 1 + H^{(i - 1)}[u_1]$ . According to the greedy update described in Algorithm 3, in $H_{1}$ , user $i$ will add weight 1 to $u_{1}$ and users $i + 1, i + 2, \ldots, N$ will also to $u_{1}$ since $H^{(i)}[u_1] &gt; H^{(i)}[u_2]$ . In $H_{2}$ , users $i + 1, i + 2, \ldots, N$ will add to $u_{2}$ since $H^{(i - 1)}[u_1] &lt; H^{(i - 1)}[u_2]$ . This process is described in figure 3. Therefore the $\ell_1$ -sensitivity of the histogram built using Greedy Policy update (Algorithm 3) can be $\Omega(\Gamma, N)$ .
+$i$ 's contribution as $H^{(i)}[u]$ . Suppose user $i$ has only item $u_{1}$ while users $i + 1, i + 2, \ldots, N$ have both items. Let $H_{1}$ be the histogram generated with all $\mathbf{N}$ users while $H_{2}$ be the histogram generated without user $i$ . Let $\Delta_0 = 2$ and $H^{(i - 1)}[u_1] < H^{(i - 1)}[u_2] < 1 + H^{(i - 1)}[u_1]$ . According to the greedy update described in Algorithm 3, in $H_{1}$ , user $i$ will add weight 1 to $u_{1}$ and users $i + 1, i + 2, \ldots, N$ will also to $u_{1}$ since $H^{(i)}[u_1] > H^{(i)}[u_2]$ . In $H_{2}$ , users $i + 1, i + 2, \ldots, N$ will add to $u_{2}$ since $H^{(i - 1)}[u_1] < H^{(i - 1)}[u_2]$ . This process is described in figure 3. Therefore the $\ell_1$ -sensitivity of the histogram built using Greedy Policy update (Algorithm 3) can be $\Omega(\Gamma, N)$ .
 
 # F. Dataset Details
 
 Using a log-log scale, the frequency of users for each unigram vs. the rank of the unigram is linear (Figure 4). In other words, the lowest ranked (most common) unigrams are used by almost all users while the highest ranked (least common) unigrams are used by very few users.
 
 ![img-3.jpeg](img-3.jpeg)
-Figure 4. Frequency (i.e. number of users who use the unigram) vs. rank of the unigram (based on frequency) on a log-log scale. This linear relationship shows that the frequency of unigrams among users also follows Zipf's law (power law), i.e., count $\propto 1 / \mathrm{rank}^{\alpha}$ for some constant $\alpha &gt;0$ . The $\alpha$ in this case is $\approx 1$ .
+Figure 4. Frequency (i.e. number of users who use the unigram) vs. rank of the unigram (based on frequency) on a log-log scale. This linear relationship shows that the frequency of unigrams among users also follows Zipf's law (power law), i.e., count $\propto 1 / \mathrm{rank}^{\alpha}$ for some constant $\alpha >0$ . The $\alpha$ in this case is $\approx 1$ .
 
 The distribution of how many unigrams each user uses also follows a long tail distribution. While the top 10 users contribute between 850 and 2000 unique unigrams, most users $(93.1\%)$ contribute less than 100 unique unigrams. Table 1 summarizes the percentage of users with a unique vocabulary smaller than each threshold T provided.
 

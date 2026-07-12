@@ -63,7 +63,7 @@ You need to learn how to obtain only useful software, and how to not install bad
 
 ## Cleaning up files
 
-Go to Computer. Right click on Local Disc (C:). Select Properties. In the window that appears, click Disc Cleanup. Select everything on the list (this will clean out your Recycle Bin as well), then click OK. Next, navigate to C:\Users\YourUserName\AppData\Local\Temp. Select everything, and delete. If you get a warning that "action can't be completed" then Skip. If you do not see the AppData folder listed in the folder named with your username, go to Start&gt;Control Panel&gt;Folder Options and select "Show hidden files, folders, and drives". Undo this after you are done with this step of cleaning out temporary files. Next, navigate to C:\Windows\Temp, and delete those files as well. The importance of this step is due to the fact that some viruses hide in one of these locations.
+Go to Computer. Right click on Local Disc (C:). Select Properties. In the window that appears, click Disc Cleanup. Select everything on the list (this will clean out your Recycle Bin as well), then click OK. Next, navigate to C:\Users\YourUserName\AppData\Local\Temp. Select everything, and delete. If you get a warning that "action can't be completed" then Skip. If you do not see the AppData folder listed in the folder named with your username, go to Start>Control Panel>Folder Options and select "Show hidden files, folders, and drives". Undo this after you are done with this step of cleaning out temporary files. Next, navigate to C:\Windows\Temp, and delete those files as well. The importance of this step is due to the fact that some viruses hide in one of these locations.
 
 ## Install helpful things
 
@@ -71,7 +71,7 @@ If you do not have a virus scanner program, obtain and install the free version 
 
 ## Update Windows
 
-Go to Start&gt;All Programs&gt;Windows Update. Unless it says that "Windows is up to date", then
+Go to Start>All Programs>Windows Update. Unless it says that "Windows is up to date", then
 
 you need to install all the updates listed. Restart your computer after updates are finished installing and recheck Windows Update again every time. This may have to be done multiple times to install all of the updates. If you get an error message that updates cannot be installed, or similar, then your computer is likely infected.
 
@@ -89,7 +89,7 @@ If you are absolutely sure you are still infected, then a knowledgeable person w
 
 ## Browser toolbars and extensions / add-ons
 
-Many browser toolbars on your browser is a sign that you are clicking OK or Submit without understanding what you are doing. Uninstall those programs both from the Control Panel&gt;Programs and Features, as well as the browser's extension / add-on managers. Those toolbars take up valuable screen space, slow your browser down, track you, and invite other infections.
+Many browser toolbars on your browser is a sign that you are clicking OK or Submit without understanding what you are doing. Uninstall those programs both from the Control Panel>Programs and Features, as well as the browser's extension / add-on managers. Those toolbars take up valuable screen space, slow your browser down, track you, and invite other infections.
 
 ## Keeping the computer physically clean
 

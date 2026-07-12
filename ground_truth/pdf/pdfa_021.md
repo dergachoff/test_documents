@@ -11,7 +11,7 @@ To minimize the environmental impact and take more responsibility to the earth w
 
 ## Content of Compliance
 
-201 substances listed in SVHC&lt;0.1 % by weight (1000 ppm)
+201 substances listed in SVHC<0.1 % by weight (1000 ppm)
 
 (For more information about SVHC candidate list, please refer to the following pages)
 

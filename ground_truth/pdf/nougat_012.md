@@ -20,7 +20,7 @@ D. OLD BUSINESS:
 - Current sample data, if available
 - Any updates or discussion from PFAS Working Group
 
-2. Update on proposed solar arrays off Lawsbrook Road &amp; Knox Trail
+2. Update on proposed solar arrays off Lawsbrook Road & Knox Trail
 
 E. NEW BUSINESS:
 
@@ -64,7 +64,7 @@ Mr. Allen informed the Board that the District has received a Notice of Non Comp
 
 Mr. Allen updated the Board on the progress of the PFAS working group. Currently, they are researching alternate supply, including bottle filling stations, rebates to those in the sensitive sub-population for purchase of bottled water, and temporary treatment for the North Acton treatment plant. Ms. Selesnick asked if there were considering rebates for treatment for residents. Mr. Allen indicated that currently that is not being discussed.
 
-### 2. Update on the proposed solar arrays off Lawsbrook Road &amp; Knox Trail
+### 2. Update on the proposed solar arrays off Lawsbrook Road & Knox Trail
 
 Mr. Allen provided an update on the solar projects. EDF will be mobilizing to the Lawsbrook Road site within the next 2 weeks. Construction is expected to be completed by the end of 2021, with commissioning in early 2022. The alternate on bill credit agreement is still under negotiation. The Knox Trail site is in the conceptual design phase. The Lawsbrook Road site will be completed first and then they will move on to Knox Trail. The PILOT for Knox Trail still needs to be negotiated with the Town of Acton. It will be a direct municipal benefit for the Knox Trail site, as the District will take all of the power generated. This should simplify the PILOT negotiation.
 

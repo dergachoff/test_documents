@@ -2,14 +2,14 @@
 
 # Pulpetti | 11
 
-Slowly Cooked Beef &amp; Pork Meatballs | Salsa Di Nonna
+Slowly Cooked Beef & Pork Meatballs | Salsa Di Nonna
 Shaved Parmigiano Reggiano
 
 # Fried Calamari | 16
 
 Fried Banana Peppers | Tzatziki | Marinara Sauce
 
-# Lobster &amp; Corn Risotto | 20/36
+# Lobster & Corn Risotto | 20/36
 
 Grilled Sweet Corn | Fresh Herbs | Shaved Parmesan Cheese
 
@@ -62,7 +62,7 @@ Squid Ink Pasta | 24
 Crab Meat | Bomba Calabrese Sauce | Toasted Bread Crumbs
 
 Rigatoni Bolognese | 23
-Traditional Beef &amp; Pork Ragù | Plum Tomatoes | Garden Herbs | Ricotta Cheese
+Traditional Beef & Pork Ragù | Plum Tomatoes | Garden Herbs | Ricotta Cheese
 
 Free Range Chicken Parmesan | 25
 Mozzarella | House-Made Marinara | Linguini
@@ -91,6 +91,6 @@ Filet Mignon | 42 Red Wine Sauce
 
 LOBSTER NIGHT!
 Wednesday | Thursday | Sunday
-2lb Lobster Served with Saffron Rice &amp; Vegetables | $35.00
+2lb Lobster Served with Saffron Rice & Vegetables | $35.00
 
 Please Inform our Staff of any Dietary Restrictions

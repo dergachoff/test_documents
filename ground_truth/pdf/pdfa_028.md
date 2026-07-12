@@ -24,7 +24,7 @@ Web: http://topology.auburn.edu/tp/
 
 Mail: Topology Proceedings
 
-Department of Mathematics &amp; Statistics
+Department of Mathematics & Statistics
 
 Auburn University, Alabama 36849, USA
 
@@ -92,7 +92,7 @@ The essential observation in the proof is that for all $n$ $\psi_n: (G \times H)
 
 We conclude with a few observations. The first answers a question of Morris, Ordman, and Thompson in the negative.
 
-Observation 1: $G \wedge H$ and $[G,H] \subseteq G \parallel H$ need not have the same topology: In $X = (\omega_1 + 1) \times \omega_1$ the two closed sets $A = \{(x,x) \{\omega_0 \leq x &lt; \omega_1\} \text{ and } B = ((\omega_1 + 1) \times \{1\}) \cup (\{\omega_1\} \times \omega_1)$ cannot be separated by open sets. Let $G = F_G(\omega_1 + 1, \omega_1)$ and $H = F_G(\omega_1, 1)$. Then $X$ is a closed subset of $G \times H$, $A$ is closed in $G \times H$ and $B = X \cap ((G \times \{e_H\}) \cup (\{e_G\} \times H))$. Hence $A$ and $(G \times \{e_H\}) \cup (\{e_G\} \times H)$ cannot be separated by open sets. It follows that $G \wedge H$ is not even regular, and thus cannot be a subspace of $G \parallel H$.
+Observation 1: $G \wedge H$ and $[G,H] \subseteq G \parallel H$ need not have the same topology: In $X = (\omega_1 + 1) \times \omega_1$ the two closed sets $A = \{(x,x) \{\omega_0 \leq x < \omega_1\} \text{ and } B = ((\omega_1 + 1) \times \{1\}) \cup (\{\omega_1\} \times \omega_1)$ cannot be separated by open sets. Let $G = F_G(\omega_1 + 1, \omega_1)$ and $H = F_G(\omega_1, 1)$. Then $X$ is a closed subset of $G \times H$, $A$ is closed in $G \times H$ and $B = X \cap ((G \times \{e_H\}) \cup (\{e_G\} \times H))$. Hence $A$ and $(G \times \{e_H\}) \cup (\{e_G\} \times H)$ cannot be separated by open sets. It follows that $G \wedge H$ is not even regular, and thus cannot be a subspace of $G \parallel H$.
 
 Observation 2: The method of proof used in the corollary
 

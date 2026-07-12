@@ -42,7 +42,7 @@ New York, New York 10036
 
 Approximate date of commencement of proposed sale to public: As soon as practicable after this Registration Statement becomes effective.
 
-If any of the securities being registered on this form are to be offered on a delayed or continuous basis pursuant to Rule 415 under the Securities Act of 1933, as amended, check the following box. ☐
+If any of the securities being registered on this form are to be offered on a delayed or continuous basis pursuant to Rule 415 under the Securities Act of 1933, as amended, check the following box. ☑
 
 If this Form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering. ☐
 
@@ -331,7 +331,7 @@ Subsequent to the above acquisition, the Company entered into information servic
 
 Our principal executive office is located at 7th Floor, Building C, No. 1010 Anling Road, Huli District, Xiamen, China 361009. Our telephone number is 86-592-2280081. Our registered office in the Cayman Islands is located at the office of Walkers Corporate Limited, Cayman Corporate Centre, 27 Hospital Road, George Town, Grand Cayman KY1-9008, Cayman Islands.
 
-Our agent for service of process in the United States is Puglisi &amp; Associates, located at 850 Library Ave., Suite 204, Newark, DE 19711. Our website is located at http://www.bluehatgroup.net. Information contained on, or that can be accessed through, our website is not a part of, and shall not be incorporated by reference into, this prospectus.
+Our agent for service of process in the United States is Puglisi & Associates, located at 850 Library Ave., Suite 204, Newark, DE 19711. Our website is located at http://www.bluehatgroup.net. Information contained on, or that can be accessed through, our website is not a part of, and shall not be incorporated by reference into, this prospectus.
 
 # Contractual Arrangements
 
@@ -828,7 +828,7 @@ We plan to continue to invest significant amounts of our resources towards produ
 
 ## Fidolle
 
-Fidolle, a ball-jointed "smart doll", is an educational, interactive product that we plan to launch in the further. We also plan to develop five additional unique Fidolle characters, with the third character expected to launch in 2021. We expect Fidolle to aid users in the development of communication and interpersonal skills. Fidolle is composed of a physical life-like "smart doll" and features a mobile game application and an online user community. Users will be able to influence the character of, and their relationship with, Fidolle by playing the game through the mobile application as well as by physically interacting with the doll. Fidolle contains multiple built-in sensor chips that will allow users to trigger challenges in the game through Bluetooth technology. Our next step in the development of Fidolle is to enable the doll to verbally communicate with users. We are also partnering with Zerodiv Inc., a Japanese company, through D&amp;S Technology to design the mobile application to be high quality and user friendly. In addition, we intend to build a Fidolle community that will integrate online and offline relationships and activities. Users will have access to a dedicated communications forum where they will be able to interact with others in the community. We intend to promote frequent interactions between users through the Fidolle platform, including by hosting a variety of social games to provide further entertainment content for users.
+Fidolle, a ball-jointed "smart doll", is an educational, interactive product that we plan to launch in the further. We also plan to develop five additional unique Fidolle characters, with the third character expected to launch in 2021. We expect Fidolle to aid users in the development of communication and interpersonal skills. Fidolle is composed of a physical life-like "smart doll" and features a mobile game application and an online user community. Users will be able to influence the character of, and their relationship with, Fidolle by playing the game through the mobile application as well as by physically interacting with the doll. Fidolle contains multiple built-in sensor chips that will allow users to trigger challenges in the game through Bluetooth technology. Our next step in the development of Fidolle is to enable the doll to verbally communicate with users. We are also partnering with Zerodiv Inc., a Japanese company, through D&S Technology to design the mobile application to be high quality and user friendly. In addition, we intend to build a Fidolle community that will integrate online and offline relationships and activities. Users will have access to a dedicated communications forum where they will be able to interact with others in the community. We intend to promote frequent interactions between users through the Fidolle platform, including by hosting a variety of social games to provide further entertainment content for users.
 
 The trend of collecting and interacting with ball-jointed dolls originated in Japan. We believe that the fans of ball-jointed dolls have formed a community in Japan as well as in China. We believe that customers in China have a preference towards ball-jointed dolls with Japanese elements. For this reason, we have cooperated with a Japanese company in developing Fidolle.
 
@@ -1277,7 +1277,7 @@ Administrative Regulations on Compulsory Product Certification was formulated pu
 
 To guarantee the safety and quality of children's toy, protect children's health and safety, the Standardization Administration of the People's Republic of China has revised GB 6675-2003 National Safety Technical Code for Toys and documented to GB 6675-2014 Safety of Toys National Standard 1-4 Parts, which were enforced as of January 1, 2016.
 
-Four Mandatory National Standards are Part 1 of Safety of Toys: Basic Norm, Part 2 of Safety of Toys: Mechanical and Physical Properties, Part 3 of Safety of Toys: Flammability and &lt;Part 4 of Safety of Toys: Migration of Specific Elements.
+Four Mandatory National Standards are Part 1 of Safety of Toys: Basic Norm, Part 2 of Safety of Toys: Mechanical and Physical Properties, Part 3 of Safety of Toys: Flammability and <Part 4 of Safety of Toys: Migration of Specific Elements.
 
 Since the date of enforcement, all toy products enter into Chinese mainland market shall meet the requirement of new Mandatory National Standards, and the old GB 6675-2003 National Safety Technical Code for Toys was invalidated with the enforcement of new Mandatory National Standards.
 
@@ -1313,7 +1313,7 @@ Caifan He has served as chief financial officer and a member of the board of dir
 
 Jianyong Cai has served as chief technology officer and a member of the board of directors of Blue Hat since December 2018. Mr. Cai has served as a director, deputy general manager and chief engineer of Blue Hat Fujian since January 2010. Mr. Cai taught in the School of Optoelectronics and Information Engineering of Fujian Normal University from August 1983 to June 2002. Since July 2002, Mr. Cai has served as an associate professor at the School of Optoelectronics and Information Engineering at Fujian Normal University, where he mainly works on Data Communication Principles, Communication Network Foundation, Software Engineering and other undergraduate courses as well as Communication Network Theory and Technology, Computer Network Architecture and other postgraduate courses. Mr. Cai received a Bachelor's Degree in Data Communication Principles, Communication Network Foundation and Software Engineering from University of Science and Technology of China.
 
-Qinyi Fu has served as a member of the board of directors of Blue Hat since December 2018. Mr. Fu served as an auditor of Ernst &amp; Young China Certified Public Accountants from October 2010 to January 2012. Mr. Fu served as a senior auditor of Deloitte China Certified Public Accountants from January 2012 to December 2015. Mr. Fu served as a partner of Ruihua Certified Public Accountants from December 2015 to May 2018. Mr. Fu has served as a partner of Dahua Certified Public Accountants since June 2018. Mr. Fu received a Bachelor's Degree in International Economics and Trade and a Master's Degree in International Economics from Xiamen University.
+Qinyi Fu has served as a member of the board of directors of Blue Hat since December 2018. Mr. Fu served as an auditor of Ernst & Young China Certified Public Accountants from October 2010 to January 2012. Mr. Fu served as a senior auditor of Deloitte China Certified Public Accountants from January 2012 to December 2015. Mr. Fu served as a partner of Ruihua Certified Public Accountants from December 2015 to May 2018. Mr. Fu has served as a partner of Dahua Certified Public Accountants since June 2018. Mr. Fu received a Bachelor's Degree in International Economics and Trade and a Master's Degree in International Economics from Xiamen University.
 
 Jun Ouyang has served as a member of the board of directors of Blue Hat since December 2018. Mrs. Ouyang served as a professional teacher in the Department of Economic Management of Zhangzhou City College from August 2009 to August 2016. Mrs. Ouyang has been studying for a Ph.D. in Marketing from Xiamen University since September 2016. Mrs. Ouyang received a Bachelor's Degree in Computer Science and Engineering from Xi'an University of Finance and Economics and a Master's Degree in Management Science and Engineering from Fuzhou University.
 
@@ -1939,7 +1939,7 @@ We are incorporated under the laws of the Cayman Islands as an exempted company 
 
 Substantially all of our assets are located outside the United States. In addition, most of our directors and executive officers are nationals or residents of jurisdictions other than the United States and substantially all of their assets are located outside the United States. As a result, it may be difficult or impossible for you to effect service of process within the United States upon us or these persons, or to enforce judgments obtained in U.S. courts against us or them, including judgments predicated upon the civil liability provisions of the securities laws of the United States or any state in the United States. It may also be difficult for you to enforce judgments obtained in U.S. courts based on the civil liability provisions of the U.S. federal securities laws against us and our executive officers and directors.
 
-We have appointed Puglisi &amp; Associates as our agent to receive service of process with respect to any action brought against us in the United States in connection with this offering under the federal securities laws of the United States or of any State in the United States.
+We have appointed Puglisi & Associates as our agent to receive service of process with respect to any action brought against us in the United States in connection with this offering under the federal securities laws of the United States or of any State in the United States.
 
 ## Cayman Islands
 
@@ -2210,7 +2210,7 @@ We have reviewed originals, copies, drafts or conformed copies of the following 
 
 1.1 A copy of the Certificate of Incorporation dated 13 June 2018;
 1.2 A copy of the register of directors of the Company;
-1.3 A copy of the Amended and Restated Memorandum and Articles of Association of the Company adopted by special resolution passed on 25 March 2019 and effective immediately upon the closing of the IPO (the "M&amp;A");
+1.3 A copy of the Amended and Restated Memorandum and Articles of Association of the Company adopted by special resolution passed on 25 March 2019 and effective immediately upon the closing of the IPO (the "M&A");
 1.4 A copy of the Certificate of Good Standing dated 16 June 2021, issued by the Registrar of Companies in the Cayman Islands (the "Certificate of Good Standing");
 
 Resident Hong Kong Partners: Shaun Folpp (British Virgin Islands) and Jenny Nip (England and Wales)
@@ -2245,7 +2245,7 @@ Based only on the foregoing and relying upon the Assumptions (as defined in Sche
 
 (i) The Company has been duly incorporated as an exempted company with limited liability and is validly existing and in good standing under the laws of the Cayman Islands; and
 
-(ii) The Ordinary Shares, when issued in accordance with the terms of the Documents, when issued and paid for in accordance with the M&amp;A and the terms of the Documents for the consideration expressed therein, and the name of the holders being entered, in respect of such shares, into the register of members of the Company, will be validly issued, fully paid and non-assessable.
+(ii) The Ordinary Shares, when issued in accordance with the terms of the Documents, when issued and paid for in accordance with the M&A and the terms of the Documents for the consideration expressed therein, and the name of the holders being entered, in respect of such shares, into the register of members of the Company, will be validly issued, fully paid and non-assessable.
 
 We hereby consent to the use of this opinion as an exhibit to the Registration Statement filed with the Commission and to the use of our name under the caption "Legal Matters" in the Registration Statement. In giving such consent, we do not thereby admit that we come within the category of persons whose consent is required under section 7 of the Securities Act, or the rules and Regulations of the Commission thereunder. This opinion may not be used, circulated or otherwise referred to for any purpose other than as set out herein.
 

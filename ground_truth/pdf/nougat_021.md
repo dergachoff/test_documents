@@ -25,8 +25,6 @@ The Délinç Renewable Resources Council (DRRC) has concerns regarding the joint
 
 For many years now, Délinç and other Sahtú communities have been expressing their concerns regarding diga (wolf) culls to ENR and co-management bodies including the Sahtú Renewable Resources Board (SRRB) and the Wek'eezhli Renewable Resources Board (WRRB). At the 2016 SRRB hearing on Bluenose East, Elders from all 5 Sahtú communities described the important relationship between diga and żekwę (caribou). The Elders explained that the diga keep the żekwę populations healthy, that killing all the diga might actually wipe out the żekwę, and that the diga must be respected. This relationship is also described in Délinç's Belarewile Gots' ę Żekwę, or caribou conservation plan, which was formally approved as a community conservation plan by the SRRB and was accepted and endorsed by the Minister of the Environment and Natural Resources in 2016.
 
-S
-
 # Deline Renewable Resource Council
 
 P.O Box 156

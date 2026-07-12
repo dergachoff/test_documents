@@ -1,12 +1,12 @@
 Sioux Lookout First Nations Health Authority
 
-Alcohol Use &amp; CVID-19
+Alcohol Use & CVID-19
 
 # COVID-19 CAN INCREASE THE ANXIETY AND LONELINESS PEOPLE FACE EVERY DAY.
 
 You, or someone you love, may be triggered to pick up a drink to cope with these uncertain times. For those who drink alcohol on a daily basis, limited access to their regular supply can lead to withdrawal, which could be fatal. Alcohol and binge drinking can also weaken the immune system, putting people at greater risk for getting COVID-19. Protect yourself and loved ones by:
 
-## RECOGNIZING ALCOHOL USE &amp; THE SIGNS OF WITHDRAWL
+## RECOGNIZING ALCOHOL USE & THE SIGNS OF WITHDRAWL
 
 Symptoms of alcohol withdrawal include: irritability, anxiety, agitation, being unable to sleep, upset stomach and vomiting.
 

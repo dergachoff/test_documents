@@ -42,7 +42,7 @@ Faculty Co-ordinator:
 
 Professor Ratna Kapur
 
-Global Professor of Law &amp; Director
+Global Professor of Law & Director
 
 Global Justice Programme (GJP), Jindal Global Law School
 
@@ -72,7 +72,7 @@ India's First Public Policy School
 
 Jindal School of
 
-Liberal Arts &amp; Humanities
+Liberal Arts & Humanities
 
 India's First Transnational Humanities School
 

@@ -11,7 +11,7 @@ Go North on Edgell Rd, turn **RIGHT** on Boston Post Road (RT-20) and a quick **
 
 ![img-0.jpeg](img-0.jpeg)
 
-Directions: Maynard Rod &amp; Gun Club
+Directions: Maynard Rod & Gun Club
 
 - 1 -
   Rev: May 21, 2021
@@ -22,7 +22,7 @@ Take the exit for RT 117 East to Stow, Turn LEFT that the lights at the end of t
 
 ![img-1.jpeg](img-1.jpeg)
 
-Directions: Maynard Rod &amp; Gun Club
+Directions: Maynard Rod & Gun Club
 Rev: May 21, 2021
 
 From the intersection of Rt. 128 and Mass Pike
@@ -31,7 +31,7 @@ Take Route 20 East toward Waltham. Turn LEFT at the lights at Stow Street, at th
 
 ![img-2.jpeg](img-2.jpeg)
 
-Directions: Maynard Rod &amp; Gun Club
+Directions: Maynard Rod & Gun Club
 
 - 3 -
   Rev: May 21, 2021

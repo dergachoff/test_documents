@@ -78,7 +78,7 @@ g) Updates from WACs
 - Last Mountain Lake (no report)
 - Wascana Creek
 - A meeting needs to be set up soon.
-- The Wascana Creek C &amp; D will be doing a tour of the creek this fall.
+- The Wascana Creek C & D will be doing a tour of the creek this fall.
 
 It was noted that we should have a minimal timeframe for notice to our watershed advisory committee meetings. The notice should be, if possible, written.
 

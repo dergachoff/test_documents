@@ -42,6 +42,6 @@ Cycling Projects is committed to protecting and respecting the personal data tha
 
 Cycling Projects - Wheels for All The national inclusive cycling charity
 
-11/13 Wilson Patton Street, Warrington WA1 1PG.
+11/13 Wilson Patten Street, Warrington WA1 1PG.
 
 Company limited by guarantee Reg No. 2618968. Charity No. 1003309

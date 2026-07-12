@@ -22,7 +22,7 @@ Statistics 101: Logistic Regression, An Introduction
 
 What is Logistic Regression? Practical Case Study Binary logistic regression using SPSS (2018) 5 Machine Learning Books You Should Read in 2020-2021 Logistic Regression in R Logistic Regression SKLearn - Machine Learning example using Python - Part 1 (2020) Statistics with R: Logistic Regression, Lesson 19 by Courtney Brown Applied Logistic Regression Second Edition
 
-Applied Logistic Regression, Second Edition. Applied Logistic Regression, Second Edition. Author (s): David W. Hosmer. Stanley Lemeshow. First published: 13 September 2000. Print ISBN: 9780471356325 | Online ISBN: 9780471722144 | DOI: 10.1002/0471722146. Copyright © 2000 John Wiley &amp; Sons, Inc.
+Applied Logistic Regression, Second Edition. Applied Logistic Regression, Second Edition. Author (s): David W. Hosmer. Stanley Lemeshow. First published: 13 September 2000. Print ISBN: 9780471356325 | Online ISBN: 9780471722144 | DOI: 10.1002/0471722146. Copyright © 2000 John Wiley & Sons, Inc.
 
 Page 2/7
 

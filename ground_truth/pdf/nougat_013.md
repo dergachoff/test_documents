@@ -4,7 +4,7 @@ METAHELM
 
 Tools For Radical Engagement
 
-A talk by Guillaume Wiatr, Principal &amp; Founder of MetaHelm
+A talk by Guillaume Wiatr, Principal & Founder of MetaHelm
 
 # Introduction
 

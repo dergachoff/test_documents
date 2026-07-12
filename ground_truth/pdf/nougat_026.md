@@ -63,15 +63,15 @@ Report Year: 2012 12460 St. Mary's Medical Center San Francisco San Francisco Pa
 | Building Number: **BLD-01073** |                |      |                | Building Name: **McAuley Wing** |                              |
 | ------------------------------ | -------------- | ---- | -------------- | ------------------------------- | ---------------------------- |
 | **Type of Service Provided**   |                |      |                |                                 |                              |
-| ☐ Nursing                      | Inpatient Beds | ☐ 0  | Inpatient Days | ☐ 0                             | ☐ Surgical                   |
-| ☐ IntensiveCare                | Inpatient Beds | ☐ 0  | Inpatient Days | ☐ 0                             | ☐ Anesthesia                 |
-| ☐ Pediatric/Adolescent         | Inpatient Beds | ☐ 0  | Inpatient Days | ☐ 0                             | ☑ Clinical Lab               |
-| ☑ Psychiatric Nursing          | Inpatient Beds | ☐ 22 | Inpatient Days | ☐ 2753                          | ☐ Radiological/Imaging       |
-| ☐ Obstetrical Ante/Postprtum   | Inpatient Beds | ☐ 0  | Inpatient Days | ☐ 0                             | ☑ Pharmaceutical             |
-| ☐ Intermediate Care            | Inpatient Beds | ☐ 0  | Inpatient Days | ☐ 0                             | ☑ Dietetic                   |
-| ☐ Skilled Nursing              | Inpatient Beds | ☐ 0  | Inpatient Days | ☐ 0                             | ☑ Administration             |
-| Total Beds this Building       |                |      |                | ☐ 22                            | ☐ Support Services           |
-|                                |                |      |                | ☐ 0                             | ☐ Obstetrical Cesarean/Deliv |
+| ☐ Nursing                      | Inpatient Beds | 0    | Inpatient Days | 0                               | ☐ Surgical                   |
+| ☐ IntensiveCare                | Inpatient Beds | 0    | Inpatient Days | 0                               | ☐ Anesthesia                 |
+| ☐ Pediatric/Adolescent         | Inpatient Beds | 0    | Inpatient Days | 0                               | ☑ Clinical Lab               |
+| ☑ Psychiatric Nursing          | Inpatient Beds | 22   | Inpatient Days | 2753                            | ☐ Radiological/Imaging       |
+| ☐ Obstetrical Ante/Postprtum   | Inpatient Beds | 0    | Inpatient Days | 0                               | ☑ Pharmaceutical             |
+| ☐ Intermediate Care            | Inpatient Beds | 0    | Inpatient Days | 0                               | ☑ Dietetic                   |
+| ☐ Skilled Nursing              | Inpatient Beds | 0    | Inpatient Days | 0                               | ☑ Administration             |
+| Total Beds this Building       |                |      |                | 22                              | ☐ Support Services           |
+|                                |                |      |                | 0                               | ☐ Obstetrical Cesarean/Deliv |
 |                                |                |      |                | ☑ Central Plant                 | ☑ Emergency                  |
 |                                |                |      |                | ☐ Nuclear Medicine              | ☐ Rehabilitation Therapy     |
 |                                |                |      |                | ☐ Renal Dialysis                | ☐ Outpatient Surgery         |

@@ -1,6 +1,6 @@
 Tea Board India
 
-(Under Ministry of Commerce &amp; Industry, Dept. of Commerce, Govt. of India)
+(Under Ministry of Commerce & Industry, Dept. of Commerce, Govt. of India)
 
 14, B.T.M Sarani (Brabourne Road), Kolkata- 700 001
 

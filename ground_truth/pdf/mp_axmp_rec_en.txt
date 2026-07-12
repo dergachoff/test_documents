@@ -201,7 +201,7 @@ In order to ensure supervision of clinical trials and the trial participants’ 
 
 3.3.1 All AxMPs
 
-Reduced safety reporting / selective safety data collection may apply with regard to all AxMPs, irrespective of their authorisation status, according to Article 41 of the CTR (safety reporting as of protocol) and ICH E19⁶ provided that this is specified in the protocol (see Q&amp;A on Safety Addendum V2⁷).
+Reduced safety reporting / selective safety data collection may apply with regard to all AxMPs, irrespective of their authorisation status, according to Article 41 of the CTR (safety reporting as of protocol) and ICH E19⁶ provided that this is specified in the protocol (see Q&A on Safety Addendum V2⁷).
 
 As per Article 41 of the CTR, the investigator must record and report to the sponsor all adverse events (including adverse events with a suspected causal association with AxMPs only, irrespective of their authorisation status) unless the protocol provides otherwise. The sponsor is obliged to keep detailed records of all adverse events reported to them by the investigator. In addition, the procedure for reporting adverse events with suspected causal relationship with AxMPs should be clearly defined in the protocol.
 
@@ -354,7 +354,7 @@ For example, additional labelling may be required if the product is to be used a
 
 Auxiliary Medicinal Products in Clinical Trials - Annex
 
-The language of the information on the label should be in the language(s) used in the Member States where the trial will be conducted. Multiple languages are allowed. English-only labelling may be acceptable (see also annex II to the CTR Q&amp;A¹³).
+The language of the information on the label should be in the language(s) used in the Member States where the trial will be conducted. Multiple languages are allowed. English-only labelling may be acceptable (see also annex II to the CTR Q&A¹³).
 
 For authorised IMPs that are provided with EU/EEA commercial labelling that is not in the language of the Member State where the clinical trial is to be conducted, a label in the applicable language may be required. In some cases, a full re-labelling in the applicable language may be appropriate instead.
 

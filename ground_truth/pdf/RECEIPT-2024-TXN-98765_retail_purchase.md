@@ -16,7 +16,7 @@ AUDIO-5521 1 @ $349.99
 Member Discount $-50.00
 $299.99
 USB-C Hub 7-in-1 Adapter
-with HDMI &amp; Ethernet
+with HDMI & Ethernet
 ACC-8834 2 @ $79.99
 $159.98
 Portable SSD 2TB

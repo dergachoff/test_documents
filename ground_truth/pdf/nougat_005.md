@@ -1,6 +1,6 @@
 APCO
 
-2021 Annual Report &amp; Action Plan
+2021 Annual Report & Action Plan
 
 Date printed: 28/05/2021
 
@@ -65,7 +65,7 @@ AUSTRALIAN
 
 PACKAGING
 
-COOPERATING
+COVENANT
 
 ORGANISATION
 
@@ -73,7 +73,7 @@ APCO Annual Reporting Tool © 2017-2021
 
 APCO
 Myer Holdings Limited
-2021 Annual Report &amp; Action Plan
+2021 Annual Report & Action Plan
 
 # REPORTING FRAMEWORK
 
@@ -107,11 +107,11 @@ There are documented procedures in place (e.g. to implement the Sustainable Pack
 
 **LEVEL 3** — **ADVANCED**
 
-The organisation has specific, measurable targets in place, or data tracking shows that &gt;20% of products have achieved the desired outcome.
+The organisation has specific, measurable targets in place, or data tracking shows that >20% of products have achieved the desired outcome.
 
 **LEVEL 4** — **LEADING**
 
-The organisation has more rigorous procedures in place, or an ambitious target has been met e.g. &gt;50% of products have achieved the desired outcome.
+The organisation has more rigorous procedures in place, or an ambitious target has been met e.g. >50% of products have achieved the desired outcome.
 
 **LEVEL 5** — **BEYOND BEST PRACTICE**
 
@@ -135,13 +135,13 @@ APCO is a co-regulatory, not for profit organisation that partners with governme
 APCO
 AUSTRALIAN
 PACKAGING
-COURSENAI
+COVENANT
 ORGANISATION
 APCO Annual Reporting Tool © 2017-2021
 Page 2 of 5
 
 APCO
-2021 Annual Report &amp; Action Plan
+2021 Annual Report & Action Plan
 Myer Holdings Limited
 
 # COMMITMENTS
@@ -172,7 +172,7 @@ Criteria 1.4 INDUSTRY LEADERSHIP (recommended)
 
 Your organisation is committed to: (1) Investigating collaborative or industry leadership actions to improve packaging sustainability. (2) Being involved in a program or initiative to improve packaging sustainability through collaboration and leadership. (3) Being involved in multiple programs or initiatives to improve packaging sustainability through collaboration and industry leadership.
 
-Criteria 2.1 PACKAGING DESIGN &amp; PROCUREMENT (core)
+Criteria 2.1 PACKAGING DESIGN & PROCUREMENT (core)
 
 ## 4. Leading
 
@@ -181,12 +181,12 @@ Your organisation is committed to: Reviewing at least 80% of packaging with refe
 APCO
 AUSTRALIAN
 PACKAGING
-COSTMARE
+COVENANT
 ORGANISATION
 APCO Annual Reporting Tool © 2017-2021
 
 APCO
-2021 Annual Report &amp; Action Plan
+2021 Annual Report & Action Plan
 Myer Holdings Limited
 
 # COMMITMENTS
@@ -197,7 +197,7 @@ Criteria 2.2 PACKAGING MATERIALS EFFICIENCY (core)
 
 Your organisation is committed to: Reducing packaging weight or optimising packaging material efficiency in up to 20% of products.
 
-Criteria 2.3 RECYCLED &amp; RENEWABLE MATERIALS (core)
+Criteria 2.3 RECYCLED & RENEWABLE MATERIALS (core)
 
 ## 2. Good progress
 
@@ -230,13 +230,13 @@ Your organisation is committed to: Developing a plan or investigating opportunit
 APCO
 AUSTRALIAN
 PACKAGING
-COOPERATING
+COVENANT
 ORGANISATION
 APCO Annual Reporting Tool © 2017-2021
 Page 4 of 5
 
 APCO
-2021 Annual Report &amp; Action Plan
+2021 Annual Report & Action Plan
 Myer Holdings Limited
 
 # COMMITMENTS

@@ -98,7 +98,7 @@ Glasses and wristwatches are two of the most common functional gadgets found on 
 ⁷https://jins-meme.com/en/
 ⁸https://pupil-labs.com/news/2019-01-09/pupil-invisible-beta-launch.html
 
-Ubiquitous Smart Eyewear Interactions using Implicit Sensing and Unobtrusive Unconventional Multi-Output Input, September 9-13, 2019, London, United Kingdom
+Ubiquitous Smart Eyewear Interactions using Implicit Sensing and Unobtrusive Information Output, September 9-13, 2019, London, United Kingdom
 
 ![img-0.jpeg](img-0.jpeg)
 
@@ -154,7 +154,7 @@ Combining head movement detection by IMU sensors with physical contextual inform
 
 Implicit assistance contributes to better accessibility in scenarios where users could not reach other devices, such as
 
-Ubiquitous Smart Eyewear Interactions using Implicit Sensing and Unobtrusive Unirhaput, September 9-13, 2019, London, United Kingdom
+Ubiquitous Smart Eyewear Interactions using Implicit Sensing and Unobtrusive Information Output, September 9-13, 2019, London, United Kingdom
 
 |                 | Implicit Input                                                                                                                                                                                   | Explicit Output                                               |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------- |

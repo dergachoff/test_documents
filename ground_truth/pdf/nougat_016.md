@@ -10,7 +10,7 @@ Produced by the City of Kirkland.
 © 2020. The City of Kirkland, all rights reserved.
 No warranties of any sort, including but not limited to
 accuracy, fitness or merchantability, accompany this product.
-Path: M\IT\Meds\Planning\MerhoodAcc\Map\Lakeview.msd
+Path: M:\IT\Mxds\Planning\NbrhoodAsscMaps\lakeview.mxd
 
 ![img-2.jpeg](img-2.jpeg)
 

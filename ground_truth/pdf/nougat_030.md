@@ -1,6 +1,6 @@
 ![img-0.jpeg](img-0.jpeg)
 
-# Texas Fish &amp; Game Stamps
+# Texas Fish & Game Stamps
 
 ![img-1.jpeg](img-1.jpeg)
 
@@ -12,7 +12,7 @@ Naples, Florida
 
 ![img-2.jpeg](img-2.jpeg)
 
-Fish &amp; Game Collector Handbook Number 8
+Fish & Game Collector Handbook Number 8
 
 # Contents
 
@@ -170,7 +170,7 @@ Black serial numbers.
 1979 $3.25, Hunter/deer [Annette M. Neal] 5.00 —
 1980 $3.25, Nocked arrow [Saldana] 25.00 —
 1981 $3.25, Arrowhead [Josie Salas-Cox] 15.00 —
-1982 $3.25, Bow &amp; arrow [Josie Salas-Cox] 4.00 —
+1982 $3.25, Bow & arrow [Josie Salas-Cox] 4.00 —
 1983 $6.00, Arrow parts [Josie Salas-Cox] 25.00 —
 1984 $6.00, Archer [] 25.00 —
 1985 $6.00, Archer [Josie Salas—Cox] 22.00 —
@@ -183,11 +183,11 @@ Black serial numbers.
 1992 $6.00, Arrows [Clemente Guzman] 12.00 —
 1993 $6.00, Hunting buffalo [Rob Fleming] 12.00 —
 1994 $6.00, Deer [Linda Wells] 12.00 —
-1995 $6.00, Arrow &amp; bow [Linda Wells] 12.00 —
+1995 $6.00, Arrow & bow [Linda Wells] 12.00 —
 
 Change to collector-only stamps, issued on calendar year basis
 
-1996 $3.00, Arrows &amp; antler [Rob Fleming] 2.50
+1996 $3.00, Arrows & antler [Rob Fleming] 2.50
 1997 $3.00, Arrowheads [Clemente Guzman] 2.50
 1998 $3.00, Hunters [Kenneth Helgren] 2.50
 1999 $3.00, Indian [Clemente Guzman] 2.50
@@ -222,7 +222,7 @@ Required for hunting; show expiration date on stamp.
 Change to collector-only stamps, issued on calendar year basis
 
 1996 $3, Hunter [Clemente Guzman] 2.50
-1997 $3, Flintlock &amp; Powder [Linda Wells] 2.50
+1997 $3, Flintlock & Powder [Linda Wells] 2.50
 1998 $3, Mountain Man [Rob Fleming] 2.50
 1999 $3, Hunter [Clemente Guzman] 2.50
 2000 $3, Riding hunter [Rob Fleming] 2.50
@@ -289,7 +289,7 @@ Required for hunting; show expiration date on stamp.
 Change to collector-only stamps, calendar year basis
 
 1996 $3, Turkey pair [Ken Carlson] 2.50
-1997 $3, Turkey &amp; cactus [John Dearman] 2.50
+1997 $3, Turkey & cactus [John Dearman] 2.50
 1998 $3, Turkey pair [Robert Hautman] 2.50
 1999 $3, Turkey [Ragan Gennusa] 2.50
 2000 $3, Turkey trio [Eddie LeRoy] 2.50
@@ -344,7 +344,7 @@ Fleming, Rob, 8, 9, 11, 12, 21, 22, 27, 28, 33, 34, 35, 36
 
 Gennusa, Ragan, 12, 13, 19, 34
 
-Gentling, Scott &amp; Stuart, 14, 17, 36, 37, 45
+Gentling, Scott & Stuart, 14, 17, 36, 37, 45
 
 Guzman, Clemente, 8, 9, 10, 11, 12, 21, 22, 26, 27, 28, 33, 34, 35, 36, 37, 38, 39, 40
 

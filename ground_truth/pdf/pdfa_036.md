@@ -97,7 +97,7 @@ K2 Australian Fund Net Monthly Returns in AUD
 | Incept  |      |      |      |      |      |      |      |      |       |      |      | 654.7  | 462.8   |                   |              |               |
 | Incept  |      |      |      |      |      |      |      |      |       |      |      | 9.9%pa | 8.4%pa  | 26.5%             | -5.0%        |               |
 
-(1) S&amp;P/ASX All Ordinaries Accumulation Index
+(1) S&P/ASX All Ordinaries Accumulation Index
 
 DISCLAIMER: Returns are shown after fees (including performance fees) and expenses have been deducted and assume the reinvestment of income distributions. Please note that past performance is not a reliable indicator of future performance. The information contained in this document is produced by K2 Asset Management Ltd ("K2") in good faith, but does not constitute any representation or offer by K2. It is subject to change without notice, and is intended as general information only and is not complete or definitive. K2 does not accept any responsibility, and disclaims any liability whatsoever for loss caused to any party by reliance on the information in this document. A product disclosure statement for general information on any Fund referred to in this document can be obtained at www.k2am.com.au or by contacting K2. You should read the product disclosure statement and consider whether the product is appropriate for you before making a decision to acquire or continue to hold an interest in a Fund. Fees referred to in this document are inclusive of GST and RITC and do not include expense recoveries.
 

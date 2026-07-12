@@ -6,7 +6,7 @@ We wish to address the following excerpt from page 22 of the Discussion Paper, f
 
 We make this submission out of concern for the dire needs and lack of appropriate resourcing to best support pregnant women attending RHH antenatal care services.
 
-At the Royal Hobart Hospital in 2020, 656 women attending for antenatal care (approximately one third of all women in 2020) had a history of anxiety and depression. In addition, 50% of women going through the RHH, on average, start their pregnancies already with overweight or obesity. One in every 20 women started pregnancy with class 3 obesity (BMI &gt; 40).
+At the Royal Hobart Hospital in 2020, 656 women attending for antenatal care (approximately one third of all women in 2020) had a history of anxiety and depression. In addition, 50% of women going through the RHH, on average, start their pregnancies already with overweight or obesity. One in every 20 women started pregnancy with class 3 obesity (BMI > 40).
 
 Doctors and midwives working in the antenatal clinics are aware of the complex relationships between mental health and obesity. We are aware that children born to mothers suffering from poor mental health during pregnancy have an increased lifetime risk of both metabolic and psychological disorders. We are aware that obesity, excessive pregnancy weight gain and metabolic dysfunction in pregnancy are associated with an increased risk of pregnancy complications, as well as an increased lifetime risk metabolic and psychological disease for the child. But despite the best efforts of a committed team of antenatal clinicians, we often feel helpless to meaningfully intervene to improve outcomes.
 

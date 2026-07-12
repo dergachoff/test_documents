@@ -520,7 +520,7 @@ Question Papers with Answers, Study
 Reading Economics 1 Lesson 7
 Handout 12 Answers
 
-Material, Question Bank. Students can also read Tamil Nadu 12th Economics Model Question Papers 2019-2020 English &amp;
+Material, Question Bank. Students can also read Tamil Nadu 12th Economics Model Question Papers 2019-2020 English &
 
 Reading Economics 1 Lesson 7
 Handout 12 Answers

@@ -69,12 +69,12 @@ The data on the market access of renewable energy technologies were collected bo
 - How are the technical/non-technical aspects of the RE technology case monitored?
 - Information on the design, installation requirements and procedures, operational performance, and costs/financial arrangements
 
-- Conditions for the technology transfer &amp; adaptation in different partner regions
+- Conditions for the technology transfer & adaptation in different partner regions
 - What are the main requirements/preconditions for transferring the technology and applying it in other partner regions?
 - Description of the main drivers and barriers for the technology transfer (such as. Energy price, resource needs, certain support etc.)
 
 - Project results
-- Benefits &amp; lessons learnt
+- Benefits & lessons learnt
 - Post- project benefits
 
 GREBE
@@ -219,7 +219,7 @@ GREBE will be operated by eight partner organisations across six regions:
 - WDC
   WONDERFUL EQUIPMENT COORDINATES
   COMPUTER FORWARDEL AS INSTITUTE
-- Fermanagh &amp; Omagh
+- Fermanagh & Omagh
   District Council
   Comhairle Coantair
   Fhear Manach agus na hÓmaí

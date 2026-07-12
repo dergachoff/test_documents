@@ -1,7 +1,7 @@
 Print Form
 Appendix C
 
-# Notice of Completion &amp; Environmental Document Transmittal
+# Notice of Completion & Environmental Document Transmittal
 
 Mail to: State Clearinghouse, P.O. Box 3044, Sacramento, CA 95812-3044 (916) 445-0613
 For Hand Delivery/Street Address: 1400 Tenth Street, Sacramento, CA 95814
