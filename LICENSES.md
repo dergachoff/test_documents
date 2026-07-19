@@ -32,5 +32,7 @@ non-commercial benchmark use non-commercial data.
 |---|---|---|
 | [lazyc/READoc](https://huggingface.co/datasets/lazyc/READoc) | MIT | per-doc |
 | [llamaindex/ParseBench](https://huggingface.co/datasets/llamaindex/ParseBench) | Apache-2.0 | reference |
+| [bsmock/FinTabNet.c](https://huggingface.co/datasets/bsmock/FinTabNet.c) | CDLA-Permissive-2.0 | vendor |
+| [federalregister.gov](https://www.federalregister.gov) | US-PD (17 U.S.C. §105) | vendor |
 
-Vendored sources: 0. Reference-only sources: 1.
+Vendored sources: 2. Reference-only sources: 1.

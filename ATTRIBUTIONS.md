@@ -19,3 +19,19 @@ by its license. Per-document provenance (upstream id, source revision, license) 
 - **License:** Apache-2.0
 - **Used here:** 304 accepted documents (reference).
 - **Modifications:** ground truth normalized to canonical GFM (see README → How the data was modified). Derived GT is a derivative work under the upstream license.
+
+## bsmock/FinTabNet.c
+
+- **Citation:** Smock et al., "Aligning benchmark datasets for table structure recognition", ICDAR 2023 (arXiv:2303.00716)
+- **Source:** https://huggingface.co/datasets/bsmock/FinTabNet.c
+- **License:** CDLA-Permissive-2.0
+- **Used here:** 80 accepted documents (vendor).
+- **Modifications:** ground truth normalized to canonical GFM (see README → How the data was modified). Derived GT is a derivative work under the upstream license.
+
+## federalregister.gov
+
+- **Citation:** U.S. Federal Register (OFR/GPO), federalregister.gov — U.S. Government work, public domain (17 U.S.C. §105)
+- **Source:** https://www.federalregister.gov
+- **License:** US-PD (17 U.S.C. §105)
+- **Used here:** 31 accepted documents (vendor).
+- **Modifications:** ground truth normalized to canonical GFM (see README → How the data was modified). Derived GT is a derivative work under the upstream license.

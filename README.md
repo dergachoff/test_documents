@@ -18,8 +18,10 @@ this file. Re-running with the same pins is deterministic.
 
 | dataset | license | GT provenance | role |
 |---|---|---|---|
-| [lazyc/READoc](https://huggingface.co/datasets/lazyc/READoc) @`782bf954` | MIT | arXiv GT = author LaTeX→pandoc (no tables); GitHub GT = author README rendered to PDF | document |
-| [llamaindex/ParseBench](https://huggingface.co/datasets/llamaindex/ParseBench) @`2805a1d9` | Apache-2.0 | only table.jsonl ships expected_markdown (HTML tables); human-verified | page |
+| [lazyc/READoc](https://huggingface.co/datasets/lazyc/READoc) @`HEAD` | MIT | arXiv GT = author LaTeX→pandoc (no tables); GitHub GT = author README rendered to PDF | document |
+| [llamaindex/ParseBench](https://huggingface.co/datasets/llamaindex/ParseBench) @`HEAD` | Apache-2.0 | only table.jsonl ships expected_markdown (HTML tables); human-verified | page |
+| [bsmock/FinTabNet.c](https://huggingface.co/datasets/bsmock/FinTabNet.c) @`HEAD` | CDLA-Permissive-2.0 | financial-statement table crops; GT = canonicalized cell structure rendered to GFM | page |
+| [federalregister.gov](https://www.federalregister.gov) @`2026-07-` | US-PD (17 U.S.C. §105) | OFR/GPO full-text XML → GFM (headings, label blocks, GPOTABLE pipe tables) | document |
 
 Excluded on purpose: **OmniDocBench** (research-only / non-commercial — incompatible with this MIT repo)
 and **Nougat** (weights CC-BY-NC; corpus not distributed).

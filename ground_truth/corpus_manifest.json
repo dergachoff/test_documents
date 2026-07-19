@@ -3,24 +3,36 @@
   "sources": {
     "readoc": {
       "repo": "lazyc/READoc",
-      "revision": "782bf954e4d9a31ae2bcfe14ff59f1f4b2467592",
+      "revision": null,
       "license": "MIT",
       "url": "https://huggingface.co/datasets/lazyc/READoc"
     },
     "parsebench": {
       "repo": "llamaindex/ParseBench",
-      "revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "revision": null,
       "license": "Apache-2.0",
       "url": "https://huggingface.co/datasets/llamaindex/ParseBench"
+    },
+    "fintabnet": {
+      "repo": "bsmock/FinTabNet.c",
+      "revision": null,
+      "license": "CDLA-Permissive-2.0",
+      "url": "https://huggingface.co/datasets/bsmock/FinTabNet.c"
+    },
+    "federal_register": {
+      "repo": "federalregister.gov",
+      "revision": "2026-07-20",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "url": "https://www.federalregister.gov"
     }
   },
-  "manifest_sha256": "062629f9bb80c7351b0adee8c627c54454ee8bee48b2cac0ce1ccad3b4e73ef9",
+  "manifest_sha256": "b59af4dc3e975f34d4ea69d173f3347cebc4e6f20f64fd4c0aa0d5109e767ee1",
   "counts": {
-    "ACCEPT": 2521,
-    "REVIEW": 193,
-    "REJECT": 12,
-    "NO_ORACLE": 5,
-    "TRIVIAL": 5
+    "ACCEPT": 2632,
+    "REVIEW": 199,
+    "REJECT": 14,
+    "TRIVIAL": 14,
+    "NO_ORACLE": 5
   },
   "documents": [
     {
@@ -5105,7 +5117,7 @@
         "multipage-reading-order"
       ],
       "role": "tune",
-      "size_tier": "core",
+      "size_tier": "extended",
       "oracle_scores": {
         "coverage": 0.991,
         "precision": 0.998,
@@ -22934,7 +22946,7 @@
         "multipage-reading-order"
       ],
       "role": "tune",
-      "size_tier": "core",
+      "size_tier": "extended",
       "oracle_scores": {
         "coverage": 1.133,
         "precision": 0.953,
@@ -26003,7 +26015,7 @@
         "multipage-reading-order"
       ],
       "role": "tune",
-      "size_tier": "core",
+      "size_tier": "extended",
       "oracle_scores": {
         "coverage": 0.96,
         "precision": 0.99,
@@ -30677,7 +30689,7 @@
         "multipage-reading-order"
       ],
       "role": "tune",
-      "size_tier": "core",
+      "size_tier": "extended",
       "oracle_scores": {
         "coverage": 1.592,
         "precision": 0.919,
@@ -37725,6 +37737,1127 @@
         "tail_recall": 0.957,
         "table_label_support": 1.0,
         "pages": 7,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-13673",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-13673",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "44f476b386e6eb1b08b82287623c1b7939de6fc8bf3184b68bc1758c68d2b953",
+      "out_gt_md_sha256": "44f476b386e6eb1b08b82287623c1b7939de6fc8bf3184b68bc1758c68d2b953",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.921,
+        "precision": 1.0,
+        "head_recall": 0.979,
+        "tail_recall": 0.938,
+        "table_label_support": 1.0,
+        "pages": 15,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-13726",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-13726",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "e352a478de62afb2651f95f67802489d881e83405e3e85170d181069b59ec87f",
+      "out_gt_md_sha256": "e352a478de62afb2651f95f67802489d881e83405e3e85170d181069b59ec87f",
+      "transforms": {},
+      "gate_verdict": "REVIEW",
+      "exclusion_reason": "",
+      "cohorts": [
+        "selective-OCR"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.336,
+        "precision": 1.0,
+        "head_recall": 0.613,
+        "tail_recall": 0.636,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "2026-13834",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-13834",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "34809b5a3aec2345b04a9540908fa129b49b44b6d54bff21640ce2cdb1cd70c7",
+      "out_gt_md_sha256": "34809b5a3aec2345b04a9540908fa129b49b44b6d54bff21640ce2cdb1cd70c7",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.917,
+        "precision": 1.0,
+        "head_recall": 0.952,
+        "tail_recall": 0.968,
+        "table_label_support": 1.0,
+        "pages": 6,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-13845",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-13845",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "bd5776407af26e6f8f23cea5fca3e0e12ed78bd89a8347b35856087adf5b40a6",
+      "out_gt_md_sha256": "bd5776407af26e6f8f23cea5fca3e0e12ed78bd89a8347b35856087adf5b40a6",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "caption/footnote",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "core",
+      "oracle_scores": {
+        "coverage": 0.878,
+        "precision": 1.0,
+        "head_recall": 0.95,
+        "tail_recall": 0.958,
+        "table_label_support": 1.0,
+        "pages": 8,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor",
+      "pdf_sha256": "34df5e526716bd994552319cc63c4a3dcb30eadf795ceca9445b9b4d21968957",
+      "gt_txt_sha256": "07e3f1b481c8cdce1ca7ac289300b5970566860d8c7c12fe9908ffdc560ad817"
+    },
+    {
+      "id": "2026-13919",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-13919",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "84599e46121a6c40ea2e885fc44ee047ca91d396e3d388afc4d3d0deb35586d5",
+      "out_gt_md_sha256": "84599e46121a6c40ea2e885fc44ee047ca91d396e3d388afc4d3d0deb35586d5",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "formula",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.93,
+        "precision": 0.999,
+        "head_recall": 0.981,
+        "tail_recall": 0.95,
+        "table_label_support": 1.0,
+        "pages": 21,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-13978",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-13978",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "9d269040b0674d61110f3222ec6fa1b24d24cd08b7fe04b9f5bd92f7e99f589d",
+      "out_gt_md_sha256": "9d269040b0674d61110f3222ec6fa1b24d24cd08b7fe04b9f5bd92f7e99f589d",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.873,
+        "precision": 1.0,
+        "head_recall": 0.976,
+        "tail_recall": 0.914,
+        "table_label_support": 1.0,
+        "pages": 4,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14043",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14043",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "3af4eed754155554b491a1b30afdcb70f5d5e56ae0647388ae82e45b2db04ba3",
+      "out_gt_md_sha256": "3af4eed754155554b491a1b30afdcb70f5d5e56ae0647388ae82e45b2db04ba3",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "formula",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.893,
+        "precision": 1.0,
+        "head_recall": 0.976,
+        "tail_recall": 0.861,
+        "table_label_support": 1.0,
+        "pages": 6,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14090",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14090",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "ec35a876cb2bea1e1fd9b3be1b64ff3d664b192a5abed378472d01af7a577c00",
+      "out_gt_md_sha256": "ec35a876cb2bea1e1fd9b3be1b64ff3d664b192a5abed378472d01af7a577c00",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.607,
+        "precision": 1.0,
+        "head_recall": 0.886,
+        "tail_recall": 0.523,
+        "table_label_support": 1.0,
+        "pages": 21,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14114",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14114",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "7a09447a55bfe62c9a37827acb039b13dbf49f5222b4d3995006f32202b10d32",
+      "out_gt_md_sha256": "7a09447a55bfe62c9a37827acb039b13dbf49f5222b4d3995006f32202b10d32",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.655,
+        "precision": 1.0,
+        "head_recall": 0.892,
+        "tail_recall": 0.702,
+        "table_label_support": 1.0,
+        "pages": 5,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14118",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14118",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "860649ec2e221380ad4bb0028ae11fdda39625553015331f6dd2b40dafe22322",
+      "out_gt_md_sha256": "860649ec2e221380ad4bb0028ae11fdda39625553015331f6dd2b40dafe22322",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "formula",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.921,
+        "precision": 1.0,
+        "head_recall": 0.968,
+        "tail_recall": 0.957,
+        "table_label_support": 1.0,
+        "pages": 14,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14160",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14160",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "7dc2aa23aae41309189b97f9c9a9e36e69ead3e7f0e8f8428de7a11784de692a",
+      "out_gt_md_sha256": "7dc2aa23aae41309189b97f9c9a9e36e69ead3e7f0e8f8428de7a11784de692a",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.288,
+        "precision": 1.0,
+        "head_recall": 0.749,
+        "tail_recall": 0.758,
+        "table_label_support": 1.0,
+        "pages": 3,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14161",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14161",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "4986e8e44c3836e46a2d130d9c0cb8b2b48e01db52f7c32c13c096d2f737293e",
+      "out_gt_md_sha256": "4986e8e44c3836e46a2d130d9c0cb8b2b48e01db52f7c32c13c096d2f737293e",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.564,
+        "precision": 1.0,
+        "head_recall": 0.838,
+        "tail_recall": 0.711,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14205",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14205",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "e0fe922b899779fdadff28aa210b3a430fecd0a465d973c1df49a8bd0dcf3c90",
+      "out_gt_md_sha256": "e0fe922b899779fdadff28aa210b3a430fecd0a465d973c1df49a8bd0dcf3c90",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.591,
+        "precision": 1.0,
+        "head_recall": 0.955,
+        "tail_recall": 0.884,
+        "table_label_support": 1.0,
+        "pages": 3,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14260",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14260",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "84b817be792030c7a864533206203fd9f18bb6b05a3900e7647291d581b62f3a",
+      "out_gt_md_sha256": "84b817be792030c7a864533206203fd9f18bb6b05a3900e7647291d581b62f3a",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.481,
+        "precision": 0.998,
+        "head_recall": 0.901,
+        "tail_recall": 0.731,
+        "table_label_support": 1.0,
+        "pages": 5,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14316",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14316",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "2b31ed93c35d8f34cf1f5941c3956428da2df0f9ae90ed42850a3ccbf187a2a8",
+      "out_gt_md_sha256": "2b31ed93c35d8f34cf1f5941c3956428da2df0f9ae90ed42850a3ccbf187a2a8",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.252,
+        "precision": 1.0,
+        "head_recall": 0.693,
+        "tail_recall": 0.531,
+        "table_label_support": 1.0,
+        "pages": 3,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14326",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14326",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "4ef8aea859a56140ac11cb36e9f73c364b01c1701f20a2ec93974f20ffd55e5b",
+      "out_gt_md_sha256": "4ef8aea859a56140ac11cb36e9f73c364b01c1701f20a2ec93974f20ffd55e5b",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.677,
+        "precision": 1.0,
+        "head_recall": 0.895,
+        "tail_recall": 0.8,
+        "table_label_support": 1.0,
+        "pages": 4,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14329",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14329",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "ea197b4ebe9cab7cc2087c230dd0e17febce07df9969337447af04f3df814f4d",
+      "out_gt_md_sha256": "ea197b4ebe9cab7cc2087c230dd0e17febce07df9969337447af04f3df814f4d",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.29,
+        "precision": 1.0,
+        "head_recall": 0.715,
+        "tail_recall": 0.499,
+        "table_label_support": 1.0,
+        "pages": 3,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14333",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14333",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "f21de28ac663db4c09d151139eb9127f708d8f56f86839c0d3ac69b634878d9f",
+      "out_gt_md_sha256": "f21de28ac663db4c09d151139eb9127f708d8f56f86839c0d3ac69b634878d9f",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "formula",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.916,
+        "precision": 1.0,
+        "head_recall": 0.978,
+        "tail_recall": 0.917,
+        "table_label_support": 1.0,
+        "pages": 15,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14446",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14446",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "8aff5732dad9c688deb48d2becd66e005f1f262eccd14fd9f00acbd5a924d537",
+      "out_gt_md_sha256": "8aff5732dad9c688deb48d2becd66e005f1f262eccd14fd9f00acbd5a924d537",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.614,
+        "precision": 1.0,
+        "head_recall": 0.807,
+        "tail_recall": 0.723,
+        "table_label_support": 1.0,
+        "pages": 3,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14450",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14450",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "7075625c50377c8fb1623804310c8961b81ce2917939c791404efeca5bfd67bc",
+      "out_gt_md_sha256": "7075625c50377c8fb1623804310c8961b81ce2917939c791404efeca5bfd67bc",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "caption/footnote",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.907,
+        "precision": 1.0,
+        "head_recall": 0.955,
+        "tail_recall": 0.943,
+        "table_label_support": 1.0,
+        "pages": 19,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14500",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14500",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "15728649487c7bd5f90abb9239eecd2121029bd2ec25b1cf5e943d264b46620e",
+      "out_gt_md_sha256": "15728649487c7bd5f90abb9239eecd2121029bd2ec25b1cf5e943d264b46620e",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.487,
+        "precision": 1.0,
+        "head_recall": 0.777,
+        "tail_recall": 0.793,
+        "table_label_support": 1.0,
+        "pages": 4,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14524",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14524",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "00b6eda819c63479cb3e8440992659b3344071202537d40eb62668cbffa6f7fc",
+      "out_gt_md_sha256": "00b6eda819c63479cb3e8440992659b3344071202537d40eb62668cbffa6f7fc",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.733,
+        "precision": 1.0,
+        "head_recall": 0.795,
+        "tail_recall": 0.952,
+        "table_label_support": 1.0,
+        "pages": 3,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14533",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14533",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "6c7834dbfd763181a8c324e9aa3c78a8d43c131b2d8db03ff1a9c072eee7ca8c",
+      "out_gt_md_sha256": "6c7834dbfd763181a8c324e9aa3c78a8d43c131b2d8db03ff1a9c072eee7ca8c",
+      "transforms": {},
+      "gate_verdict": "REVIEW",
+      "exclusion_reason": "",
+      "cohorts": [
+        "selective-OCR"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.328,
+        "precision": 1.0,
+        "head_recall": 0.583,
+        "tail_recall": 0.581,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "2026-14540",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14540",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "0fd0037295b243889d1159a9bf9d7c0be8006ccd32d4fdba6a0b3988f50f0461",
+      "out_gt_md_sha256": "0fd0037295b243889d1159a9bf9d7c0be8006ccd32d4fdba6a0b3988f50f0461",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.909,
+        "precision": 0.996,
+        "head_recall": 0.969,
+        "tail_recall": 0.875,
+        "table_label_support": 1.0,
+        "pages": 5,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14546",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14546",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "47d61d71bb38f2b43947fb09e9add21f69b6ae579a116fc31bd3c1a695f436e0",
+      "out_gt_md_sha256": "47d61d71bb38f2b43947fb09e9add21f69b6ae579a116fc31bd3c1a695f436e0",
+      "transforms": {},
+      "gate_verdict": "REVIEW",
+      "exclusion_reason": "",
+      "cohorts": [
+        "selective-OCR"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.412,
+        "precision": 1.0,
+        "head_recall": 0.707,
+        "tail_recall": 0.642,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "2026-14552",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14552",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "c583fd936a0185cd2de2bb38d09d1089b7ecc20175d8345d5f2fe6466f347079",
+      "out_gt_md_sha256": "c583fd936a0185cd2de2bb38d09d1089b7ecc20175d8345d5f2fe6466f347079",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.654,
+        "precision": 1.0,
+        "head_recall": 0.813,
+        "tail_recall": 0.975,
+        "table_label_support": 1.0,
+        "pages": 4,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14561",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14561",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "24d1620ad10eda0d5f31df444f42a2b9714dfd376f5786a5dd46f842476f3f27",
+      "out_gt_md_sha256": "24d1620ad10eda0d5f31df444f42a2b9714dfd376f5786a5dd46f842476f3f27",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.484,
+        "precision": 1.0,
+        "head_recall": 0.865,
+        "tail_recall": 0.535,
+        "table_label_support": 1.0,
+        "pages": 4,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14563",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14563",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "6ae5693758bef721e7db7970a536e15f17e1b9b309268c2e5f0a65b25ab2135e",
+      "out_gt_md_sha256": "6ae5693758bef721e7db7970a536e15f17e1b9b309268c2e5f0a65b25ab2135e",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.448,
+        "precision": 1.0,
+        "head_recall": 0.803,
+        "tail_recall": 0.659,
+        "table_label_support": 1.0,
+        "pages": 3,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14573",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14573",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "edf0e220f5a84d54b9b146a7c29298f0e3c8a2648c9ad0f05ebf8cad3728c189",
+      "out_gt_md_sha256": "edf0e220f5a84d54b9b146a7c29298f0e3c8a2648c9ad0f05ebf8cad3728c189",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "formula",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.818,
+        "precision": 1.0,
+        "head_recall": 0.935,
+        "tail_recall": 0.879,
+        "table_label_support": 1.0,
+        "pages": 11,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14575",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14575",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "9bfa335a20443aa1a571fc9f6726b4540e166279523d52e397e6ee5cc25b725d",
+      "out_gt_md_sha256": "9bfa335a20443aa1a571fc9f6726b4540e166279523d52e397e6ee5cc25b725d",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.513,
+        "precision": 1.0,
+        "head_recall": 0.808,
+        "tail_recall": 0.608,
+        "table_label_support": 1.0,
+        "pages": 4,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14578",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14578",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "5b961c64ceda09c1518e5ec4e00a788a91c24deeb60849322dc007299a86ac1b",
+      "out_gt_md_sha256": "5b961c64ceda09c1518e5ec4e00a788a91c24deeb60849322dc007299a86ac1b",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "formula",
+        "nested-heading",
+        "caption/footnote",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "core",
+      "oracle_scores": {
+        "coverage": 0.884,
+        "precision": 0.999,
+        "head_recall": 0.964,
+        "tail_recall": 0.935,
+        "table_label_support": 0.9,
+        "pages": 19,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor",
+      "pdf_sha256": "e32de17658362f84b44a776882e13754d7fb18e8c464d71f46e066b6dbfdfcbf",
+      "gt_txt_sha256": "0d22a1e62205d75d6bf56a45c3f302cec3db333d32b94de81dcdf462fda5f955"
+    },
+    {
+      "id": "2026-14580",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14580",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "3217cbad5b329cc82141f96a9b03a2fef09b6c48539aadf73094b04ed898f237",
+      "out_gt_md_sha256": "3217cbad5b329cc82141f96a9b03a2fef09b6c48539aadf73094b04ed898f237",
+      "transforms": {},
+      "gate_verdict": "REJECT",
+      "exclusion_reason": "truncated: GT is 0.18 of a 3-page native doc (extreme length gap)",
+      "cohorts": [
+        "native-clean"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.184,
+        "precision": 1.0,
+        "head_recall": 0.739,
+        "tail_recall": 0.35,
+        "table_label_support": 1.0,
+        "pages": 3,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "2026-14581",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14581",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "b927328845e400aa7ad3de69254181729b1fb37a2b692f627498dfa6d279d6c5",
+      "out_gt_md_sha256": "b927328845e400aa7ad3de69254181729b1fb37a2b692f627498dfa6d279d6c5",
+      "transforms": {},
+      "gate_verdict": "REVIEW",
+      "exclusion_reason": "",
+      "cohorts": [
+        "selective-OCR"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.278,
+        "precision": 1.0,
+        "head_recall": 0.54,
+        "tail_recall": 0.542,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "2026-14585",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14585",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "8e86f0f4ef791336ae211a00776ebce19d445a85743d921e46af6d13b77b864c",
+      "out_gt_md_sha256": "8e86f0f4ef791336ae211a00776ebce19d445a85743d921e46af6d13b77b864c",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "nested-heading",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.824,
+        "precision": 1.0,
+        "head_recall": 0.905,
+        "tail_recall": 0.843,
+        "table_label_support": 1.0,
+        "pages": 9,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14592",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14592",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "65bc6c73bc2d64111e7f04fc630c04c961a0de4f235e7f4f71b159548797dd94",
+      "out_gt_md_sha256": "65bc6c73bc2d64111e7f04fc630c04c961a0de4f235e7f4f71b159548797dd94",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.573,
+        "precision": 1.0,
+        "head_recall": 0.804,
+        "tail_recall": 0.964,
+        "table_label_support": 1.0,
+        "pages": 3,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "2026-14593",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14593",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "ecd0dbca86ccb0c34de6c50998b134d6f89ee1f63eba5c8947c546c80e66f745",
+      "out_gt_md_sha256": "ecd0dbca86ccb0c34de6c50998b134d6f89ee1f63eba5c8947c546c80e66f745",
+      "transforms": {},
+      "gate_verdict": "REJECT",
+      "exclusion_reason": "truncated: GT is 0.17 of a 5-page native doc (extreme length gap)",
+      "cohorts": [
+        "native-clean"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.165,
+        "precision": 1.0,
+        "head_recall": 0.594,
+        "tail_recall": 0.367,
+        "table_label_support": 1.0,
+        "pages": 5,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "2026-14601",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14601",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "325c8a288caeb4df6a8979540249395ebc74a0942a2e23009b66ed83b3a6c41a",
+      "out_gt_md_sha256": "325c8a288caeb4df6a8979540249395ebc74a0942a2e23009b66ed83b3a6c41a",
+      "transforms": {},
+      "gate_verdict": "REVIEW",
+      "exclusion_reason": "",
+      "cohorts": [
+        "selective-OCR"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.302,
+        "precision": 1.0,
+        "head_recall": 0.549,
+        "tail_recall": 0.515,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "2026-14602",
+      "source_dataset": "federal_register",
+      "upstream_id": "2026-14602",
+      "source_url": "https://www.federalregister.gov",
+      "license": "US-PD (17 U.S.C. \u00a7105)",
+      "source_revision": "2026-07-20",
+      "src_gt_sha256": "8804746b11988f39e06f1c0f830b916463f295d8d21f1f20356a66503204f51a",
+      "out_gt_md_sha256": "8804746b11988f39e06f1c0f830b916463f295d8d21f1f20356a66503204f51a",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 0.54,
+        "precision": 1.0,
+        "head_recall": 0.841,
+        "tail_recall": 0.845,
+        "table_label_support": 1.0,
+        "pages": 4,
         "empty_pages": 1
       },
       "redistribute": "vendor"
@@ -47577,7 +48710,7 @@
         "multipage-reading-order"
       ],
       "role": "tune",
-      "size_tier": "core",
+      "size_tier": "extended",
       "oracle_scores": {
         "coverage": 1.087,
         "precision": 0.975,
@@ -49466,7 +50599,7 @@
         "multipage-reading-order"
       ],
       "role": "tune",
-      "size_tier": "smoke",
+      "size_tier": "core",
       "oracle_scores": {
         "coverage": 0.97,
         "precision": 0.968,
@@ -52304,7 +53437,7 @@
         "multipage-reading-order"
       ],
       "role": "tune",
-      "size_tier": "core",
+      "size_tier": "extended",
       "oracle_scores": {
         "coverage": 0.862,
         "precision": 0.995,
@@ -73084,7 +74217,7 @@
         "multipage-reading-order"
       ],
       "role": "tune",
-      "size_tier": "core",
+      "size_tier": "extended",
       "oracle_scores": {
         "coverage": 0.983,
         "precision": 0.991,
@@ -74169,6 +75302,2745 @@
         "empty_pages": 1
       },
       "redistribute": "reference"
+    },
+    {
+      "id": "ft_AAL_2002_page_41_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AAL_2002_page_41_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "69880f26de69dc48cd5b642f96b4fc8a65c49940de646ac11dcf8eb602aad71c",
+      "out_gt_md_sha256": "69880f26de69dc48cd5b642f96b4fc8a65c49940de646ac11dcf8eb602aad71c",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AAPL_2002_page_19_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AAPL_2002_page_19_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "e3be65ede7bf61a1a53d2b366cd40b46a595897a2f40d810578e4f317d88bd72",
+      "out_gt_md_sha256": "e3be65ede7bf61a1a53d2b366cd40b46a595897a2f40d810578e4f317d88bd72",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AAP_2006_page_107_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AAP_2006_page_107_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "d560d1f00e86ee7b426892f433471828106e51167b6853b3ad4677ec60cc0283",
+      "out_gt_md_sha256": "d560d1f00e86ee7b426892f433471828106e51167b6853b3ad4677ec60cc0283",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.313,
+        "precision": 0.791,
+        "head_recall": 0.98,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ABBV_2012_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ABBV_2012_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "c6519a326dfc03afea3448b09ce54fd28e2ee0d39aa8282f1c7154e5b78d8f51",
+      "out_gt_md_sha256": "c6519a326dfc03afea3448b09ce54fd28e2ee0d39aa8282f1c7154e5b78d8f51",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ABC_2005_page_26_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ABC_2005_page_26_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "a21a1e6d53b0f17d9c088fa4d55ca439a324266480d48dbaed5f347798649fe5",
+      "out_gt_md_sha256": "a21a1e6d53b0f17d9c088fa4d55ca439a324266480d48dbaed5f347798649fe5",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 0.983,
+        "head_recall": 0.943,
+        "tail_recall": 0.944,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ABMD_2003_page_22_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ABMD_2003_page_22_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "a1f86e79e9af8a594fc505739379f2ba434081b0de40238e236ed27d79ce3879",
+      "out_gt_md_sha256": "a1f86e79e9af8a594fc505739379f2ba434081b0de40238e236ed27d79ce3879",
+      "transforms": {},
+      "gate_verdict": "TRIVIAL",
+      "exclusion_reason": "",
+      "cohorts": [
+        "tables"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.0,
+        "precision": 0.0,
+        "head_recall": 0.0,
+        "tail_recall": 0.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "ft_ABT_2009_page_52_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ABT_2009_page_52_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "39d9ea837d134ff4f1d33a5dca2f0d42522ff8d9264b5e7f2ab93f04daface1b",
+      "out_gt_md_sha256": "39d9ea837d134ff4f1d33a5dca2f0d42522ff8d9264b5e7f2ab93f04daface1b",
+      "transforms": {},
+      "gate_verdict": "TRIVIAL",
+      "exclusion_reason": "",
+      "cohorts": [
+        "tables"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.0,
+        "precision": 0.0,
+        "head_recall": 0.0,
+        "tail_recall": 0.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "ft_ACN_2009_page_102_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ACN_2009_page_102_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "4d69c9d297ffdb47175aae3bba013fd75518444cb720fd9e14f323b9203153e8",
+      "out_gt_md_sha256": "4d69c9d297ffdb47175aae3bba013fd75518444cb720fd9e14f323b9203153e8",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "smoke",
+      "oracle_scores": {
+        "coverage": 1.009,
+        "precision": 0.991,
+        "head_recall": 0.983,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor",
+      "pdf_sha256": "f8af9cee9feb9c6fb3ab0860b3ad9189dfb776111f95c3506feb4e1f69e87123",
+      "gt_txt_sha256": "cebd263973b5fb5aff212509a18ba54eed6531edfe406c9b0c27b585ac99fe05"
+    },
+    {
+      "id": "ft_ADBE_1999_page_15_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ADBE_1999_page_15_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "e91e9a59ada2926a088255d7c563b688f941177eafb8e82f1b9c0315a52b2f3c",
+      "out_gt_md_sha256": "e91e9a59ada2926a088255d7c563b688f941177eafb8e82f1b9c0315a52b2f3c",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.088,
+        "precision": 0.951,
+        "head_recall": 0.933,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ADI_2007_page_101_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ADI_2007_page_101_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "990f126482cef5c091ce313c57df806109e7aa4bf97275a9ac220b8a6656fd4b",
+      "out_gt_md_sha256": "990f126482cef5c091ce313c57df806109e7aa4bf97275a9ac220b8a6656fd4b",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.089,
+        "precision": 0.9,
+        "head_recall": 0.929,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ADM_2007_page_21_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ADM_2007_page_21_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "32f5a641ba3697199e1184f2c5fddd4252a057b2355b701e4023a95e35939c5a",
+      "out_gt_md_sha256": "32f5a641ba3697199e1184f2c5fddd4252a057b2355b701e4023a95e35939c5a",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ADP_2008_page_12_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ADP_2008_page_12_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "f14e63a644eb056bc14ffb96cf39a9e9cc378858fa233b32f4e2c3df6c679708",
+      "out_gt_md_sha256": "f14e63a644eb056bc14ffb96cf39a9e9cc378858fa233b32f4e2c3df6c679708",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ADSK_2002_page_19_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ADSK_2002_page_19_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "a92fd0c474811387856925c5d5ce5fad7a87df69f879754ccab706bb6b3cf2de",
+      "out_gt_md_sha256": "a92fd0c474811387856925c5d5ce5fad7a87df69f879754ccab706bb6b3cf2de",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ADS_2007_page_106_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ADS_2007_page_106_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "0b2250d46ba69c061088ff47591f0122a47c8656ecf2a89e79e37d7ed1477ad5",
+      "out_gt_md_sha256": "0b2250d46ba69c061088ff47591f0122a47c8656ecf2a89e79e37d7ed1477ad5",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.018,
+        "precision": 0.97,
+        "head_recall": 0.986,
+        "tail_recall": 0.944,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AEE_2007_page_101_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AEE_2007_page_101_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "8cdc0cdd8657e2f972f1b7ee726b1a5af0c3eb5e9086c8951e8aeb87f411f2b1",
+      "out_gt_md_sha256": "8cdc0cdd8657e2f972f1b7ee726b1a5af0c3eb5e9086c8951e8aeb87f411f2b1",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.053,
+        "precision": 0.985,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AES_2000_page_111_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AES_2000_page_111_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "4ee88a3badfb798c6080177ee2e9dc59eaa09303518c0b9c86af97eac1e2183e",
+      "out_gt_md_sha256": "4ee88a3badfb798c6080177ee2e9dc59eaa09303518c0b9c86af97eac1e2183e",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AFL_2004_page_70_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AFL_2004_page_70_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "7d2ff28abc971dafe8f4f0feba46ccb81009dc051177a19dc99bd2e344b4be5d",
+      "out_gt_md_sha256": "7d2ff28abc971dafe8f4f0feba46ccb81009dc051177a19dc99bd2e344b4be5d",
+      "transforms": {},
+      "gate_verdict": "TRIVIAL",
+      "exclusion_reason": "",
+      "cohorts": [
+        "tables"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.0,
+        "precision": 0.0,
+        "head_recall": 0.0,
+        "tail_recall": 0.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "ft_AIG_2005_page_102_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AIG_2005_page_102_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "4f4265bc9c6debbf6023ff6a2b5dadc00ca6f60ff42cf47ae4e32dafb6ae5a1e",
+      "out_gt_md_sha256": "4f4265bc9c6debbf6023ff6a2b5dadc00ca6f60ff42cf47ae4e32dafb6ae5a1e",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 0.958,
+        "head_recall": 0.947,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AIV_2008_page_101_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AIV_2008_page_101_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "68f99d27556c70ea30ad98a98d3c66e31243570d4cb0ad5e468b062133f9f916",
+      "out_gt_md_sha256": "68f99d27556c70ea30ad98a98d3c66e31243570d4cb0ad5e468b062133f9f916",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.016,
+        "precision": 0.97,
+        "head_recall": 1.0,
+        "tail_recall": 0.979,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AIZ_2004_page_123_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AIZ_2004_page_123_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "91a4f5bc92d27d167e8e068f1341221dfdc997b7bb6cd999ec4e84ee59d97e6a",
+      "out_gt_md_sha256": "91a4f5bc92d27d167e8e068f1341221dfdc997b7bb6cd999ec4e84ee59d97e6a",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AJG_2008_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AJG_2008_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "e48ceb16579bb502c03a3450a1204f69d4a65360c8fa18e69861f29df85ca961",
+      "out_gt_md_sha256": "e48ceb16579bb502c03a3450a1204f69d4a65360c8fa18e69861f29df85ca961",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 3.797,
+        "precision": 0.427,
+        "head_recall": 0.966,
+        "tail_recall": 0.933,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AKAM_2005_page_26_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AKAM_2005_page_26_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "e45c824b45054b0af841a9d00a5df9fc3667f4485d82a3444be88c1519aed4bb",
+      "out_gt_md_sha256": "e45c824b45054b0af841a9d00a5df9fc3667f4485d82a3444be88c1519aed4bb",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ALB_2009_page_24_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ALB_2009_page_24_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "61abbd214470d4aa7b651c5aeb89adaa02c24a222b00b64641540279b01736ba",
+      "out_gt_md_sha256": "61abbd214470d4aa7b651c5aeb89adaa02c24a222b00b64641540279b01736ba",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.28,
+        "precision": 0.839,
+        "head_recall": 0.935,
+        "tail_recall": 0.917,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ALGN_2003_page_33_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ALGN_2003_page_33_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "19c3221bc22c9800a4b205f6ab6e785ae581530ac39525b653bada5ecb7a901f",
+      "out_gt_md_sha256": "19c3221bc22c9800a4b205f6ab6e785ae581530ac39525b653bada5ecb7a901f",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ALK_2002_page_18_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ALK_2002_page_18_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "0ff41209740abe27b1834fb9c6e76df33e59c438efc00c58a7cb37a343ebc1ac",
+      "out_gt_md_sha256": "0ff41209740abe27b1834fb9c6e76df33e59c438efc00c58a7cb37a343ebc1ac",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.157,
+        "precision": 0.829,
+        "head_recall": 0.951,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ALLE_2015_page_101_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ALLE_2015_page_101_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "ede89f4bc6769460b6d8835bf35ff09f937a78836b5bfa4fa8392327ff84a6bd",
+      "out_gt_md_sha256": "ede89f4bc6769460b6d8835bf35ff09f937a78836b5bfa4fa8392327ff84a6bd",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ALL_2008_page_120_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ALL_2008_page_120_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "d36a41e8c74f886e3003d057972624cc65bbfbca2fe483252cd02a6b1c15bd9b",
+      "out_gt_md_sha256": "d36a41e8c74f886e3003d057972624cc65bbfbca2fe483252cd02a6b1c15bd9b",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.011,
+        "precision": 0.982,
+        "head_recall": 0.991,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ALXN_2007_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ALXN_2007_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "b8b2ce0283398e598a402612a8e2cbb37bc1f6f567cec2d051a2b238c843966d",
+      "out_gt_md_sha256": "b8b2ce0283398e598a402612a8e2cbb37bc1f6f567cec2d051a2b238c843966d",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.054,
+        "precision": 0.97,
+        "head_recall": 0.944,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ALXN_2007_page_100_t1",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ALXN_2007_page_100_t1",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "cff006f1cf85fc7f3746b50e6061a64fc3dc72d4b9edabf55d34e8401ebecfbf",
+      "out_gt_md_sha256": "cff006f1cf85fc7f3746b50e6061a64fc3dc72d4b9edabf55d34e8401ebecfbf",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.031,
+        "precision": 0.953,
+        "head_recall": 0.906,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AMAT_2012_page_103_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AMAT_2012_page_103_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "b877ebb5a0728d2a41f5382fbc020857b2a47e7d86be12b2a6add4106f1dbb69",
+      "out_gt_md_sha256": "b877ebb5a0728d2a41f5382fbc020857b2a47e7d86be12b2a6add4106f1dbb69",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.057,
+        "precision": 0.982,
+        "head_recall": 0.953,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AMCR_2019_page_103_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AMCR_2019_page_103_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "9538d61eab6113353d4467b392eb0b252bd4d180def286bbccc165986e810f94",
+      "out_gt_md_sha256": "9538d61eab6113353d4467b392eb0b252bd4d180def286bbccc165986e810f94",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AMCR_2019_page_103_t1",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AMCR_2019_page_103_t1",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "43a3dbe5219fad7a658ca3c89568207dbf3d14726785df7b57807b172abd2c81",
+      "out_gt_md_sha256": "43a3dbe5219fad7a658ca3c89568207dbf3d14726785df7b57807b172abd2c81",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.016,
+        "precision": 0.978,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AMD_2003_page_102_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AMD_2003_page_102_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "deb06ab37127068c2ab35e95a504f142ad1da72c10c7818b6e7a8fa4313e41bb",
+      "out_gt_md_sha256": "deb06ab37127068c2ab35e95a504f142ad1da72c10c7818b6e7a8fa4313e41bb",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 2.863,
+        "precision": 0.548,
+        "head_recall": 0.987,
+        "tail_recall": 0.949,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AME_2008_page_23_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AME_2008_page_23_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "018ff2842f2ed69c1c0eef76e52fc78f5ebeab8607fd1f25e3c8970f303bfba4",
+      "out_gt_md_sha256": "018ff2842f2ed69c1c0eef76e52fc78f5ebeab8607fd1f25e3c8970f303bfba4",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AMGN_2002_page_27_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AMGN_2002_page_27_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "74c6632742386912f18ee1cd4b53abdeaea4c95fa409bda1e4556c438a5c2f9b",
+      "out_gt_md_sha256": "74c6632742386912f18ee1cd4b53abdeaea4c95fa409bda1e4556c438a5c2f9b",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.023,
+        "precision": 1.0,
+        "head_recall": 0.977,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AMP_2008_page_104_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AMP_2008_page_104_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "5a9e8e7d1a855185ad8f1f81a8292e3e98ebec8bc6d42fadc07010d6771a02be",
+      "out_gt_md_sha256": "5a9e8e7d1a855185ad8f1f81a8292e3e98ebec8bc6d42fadc07010d6771a02be",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.085,
+        "precision": 0.97,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AMT_2002_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AMT_2002_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "e9946b1b42e9c039dd3cdf46f50710123e4576ab31dd922174e9991d952b39ce",
+      "out_gt_md_sha256": "e9946b1b42e9c039dd3cdf46f50710123e4576ab31dd922174e9991d952b39ce",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AMZN_2003_page_26_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AMZN_2003_page_26_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "7cc6876f9c96268fc032f2f90aa9ea72263b6283ab69d4e8cc0d5c3eb8d91a64",
+      "out_gt_md_sha256": "7cc6876f9c96268fc032f2f90aa9ea72263b6283ab69d4e8cc0d5c3eb8d91a64",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ANET_2015_page_112_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ANET_2015_page_112_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "f6c36f01e7a6521d11998d544c15ed6c5147a888f6242dc703e384d805005a9a",
+      "out_gt_md_sha256": "f6c36f01e7a6521d11998d544c15ed6c5147a888f6242dc703e384d805005a9a",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ANET_2015_page_112_t1",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ANET_2015_page_112_t1",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "6b72a400811e045e956f28c7a1261776c27a100156fe9bcf196cb9de44823252",
+      "out_gt_md_sha256": "6b72a400811e045e956f28c7a1261776c27a100156fe9bcf196cb9de44823252",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.003,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 0.987,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ANSS_2006_page_22_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ANSS_2006_page_22_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "a66fc70d05ba046792815e776df2357ea2a1ca2804024dd2519670ac46c18e62",
+      "out_gt_md_sha256": "a66fc70d05ba046792815e776df2357ea2a1ca2804024dd2519670ac46c18e62",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.032,
+        "precision": 0.9,
+        "head_recall": 0.867,
+        "tail_recall": 0.875,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ANTM_2002_page_32_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ANTM_2002_page_32_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "74cf04a9768c8a0dcbf1af538ac6a9801f86a75bfb37e3884200017ef7ae8f49",
+      "out_gt_md_sha256": "74cf04a9768c8a0dcbf1af538ac6a9801f86a75bfb37e3884200017ef7ae8f49",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AON_2007_page_121_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AON_2007_page_121_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "9314e66d9f62f4c7f5a69312060d29492097ab45f05c55012d56f8c6314e7541",
+      "out_gt_md_sha256": "9314e66d9f62f4c7f5a69312060d29492097ab45f05c55012d56f8c6314e7541",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.061,
+        "precision": 0.938,
+        "head_recall": 0.938,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AON_2007_page_121_t1",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AON_2007_page_121_t1",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "612a377232992c9b088d4e214a15a31087e956c087ab7f357619eacd4e9707be",
+      "out_gt_md_sha256": "612a377232992c9b088d4e214a15a31087e956c087ab7f357619eacd4e9707be",
+      "transforms": {},
+      "gate_verdict": "TRIVIAL",
+      "exclusion_reason": "",
+      "cohorts": [
+        "tables"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.0,
+        "precision": 0.0,
+        "head_recall": 0.0,
+        "tail_recall": 0.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "ft_AOS_2003_page_18_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AOS_2003_page_18_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "51d121ba43ddfe06ca067a52494a50b0b0606db3649b0d965b9a99324d41d631",
+      "out_gt_md_sha256": "51d121ba43ddfe06ca067a52494a50b0b0606db3649b0d965b9a99324d41d631",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_APA_2005_page_30_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "APA_2005_page_30_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "ccc8d85bb22edf5f977f624d93fef98cba7efb6b67bae40cc7d81497e1787eb5",
+      "out_gt_md_sha256": "ccc8d85bb22edf5f977f624d93fef98cba7efb6b67bae40cc7d81497e1787eb5",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.027,
+        "precision": 0.956,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_APD_2013_page_101_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "APD_2013_page_101_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "b712d39c6bc18ac4c6c63861879dc308900bfb4cd50f43ce8610e361f268c93d",
+      "out_gt_md_sha256": "b712d39c6bc18ac4c6c63861879dc308900bfb4cd50f43ce8610e361f268c93d",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_APH_2007_page_17_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "APH_2007_page_17_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "37c936f8d96016f2d93d5868c430bba2ec8fa9fa0ca09c9f5c3cc8d4d7cd55b0",
+      "out_gt_md_sha256": "37c936f8d96016f2d93d5868c430bba2ec8fa9fa0ca09c9f5c3cc8d4d7cd55b0",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 0.918,
+        "head_recall": 0.93,
+        "tail_recall": 0.864,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_APTV_2013_page_149_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "APTV_2013_page_149_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "79f5192e1167ca73726bbdd0fe31854af1a2558f1c752f9ec3473e296938efc2",
+      "out_gt_md_sha256": "79f5192e1167ca73726bbdd0fe31854af1a2558f1c752f9ec3473e296938efc2",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.034,
+        "precision": 0.976,
+        "head_recall": 0.953,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ARE_2007_page_90_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ARE_2007_page_90_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "745ff1bd78b230a908e7481f7435c0bda298e15c2bb8568dd4b80aec45d713db",
+      "out_gt_md_sha256": "745ff1bd78b230a908e7481f7435c0bda298e15c2bb8568dd4b80aec45d713db",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.014,
+        "precision": 0.957,
+        "head_recall": 0.971,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ATO_2016_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ATO_2016_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "7a9774c3c67f4f1d239d4709ec3d0ee4e9af6012984c2da2daece2a841826b9e",
+      "out_gt_md_sha256": "7a9774c3c67f4f1d239d4709ec3d0ee4e9af6012984c2da2daece2a841826b9e",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_ATO_2016_page_100_t1",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ATO_2016_page_100_t1",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "d3587f953d0da3ec6763bf35857a11ac0a751bdaecf6ac5b1876254483de291e",
+      "out_gt_md_sha256": "d3587f953d0da3ec6763bf35857a11ac0a751bdaecf6ac5b1876254483de291e",
+      "transforms": {},
+      "gate_verdict": "TRIVIAL",
+      "exclusion_reason": "",
+      "cohorts": [
+        "tables"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.0,
+        "precision": 0.0,
+        "head_recall": 0.0,
+        "tail_recall": 0.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "ft_ATVI_2001_page_29_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ATVI_2001_page_29_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "e9614d5cb0850fd3b498bad76b77ee0b3aba5d24fe3756aa7ae84e5a9496612f",
+      "out_gt_md_sha256": "e9614d5cb0850fd3b498bad76b77ee0b3aba5d24fe3756aa7ae84e5a9496612f",
+      "transforms": {},
+      "gate_verdict": "TRIVIAL",
+      "exclusion_reason": "",
+      "cohorts": [
+        "tables"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.0,
+        "precision": 0.0,
+        "head_recall": 0.0,
+        "tail_recall": 0.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "ft_ATVI_2001_page_29_t1",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ATVI_2001_page_29_t1",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "ddac184c7562463eb7e377f5e7e3a507d2444c19d0cd0bceb7412396463cdba3",
+      "out_gt_md_sha256": "ddac184c7562463eb7e377f5e7e3a507d2444c19d0cd0bceb7412396463cdba3",
+      "transforms": {},
+      "gate_verdict": "TRIVIAL",
+      "exclusion_reason": "",
+      "cohorts": [
+        "tables"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.0,
+        "precision": 0.0,
+        "head_recall": 0.0,
+        "tail_recall": 0.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "ft_ATVI_2001_page_29_t2",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ATVI_2001_page_29_t2",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "e9614d5cb0850fd3b498bad76b77ee0b3aba5d24fe3756aa7ae84e5a9496612f",
+      "out_gt_md_sha256": "e9614d5cb0850fd3b498bad76b77ee0b3aba5d24fe3756aa7ae84e5a9496612f",
+      "transforms": {},
+      "gate_verdict": "TRIVIAL",
+      "exclusion_reason": "",
+      "cohorts": [
+        "tables"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.0,
+        "precision": 0.0,
+        "head_recall": 0.0,
+        "tail_recall": 0.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "ft_ATVI_2001_page_29_t3",
+      "source_dataset": "fintabnet",
+      "upstream_id": "ATVI_2001_page_29_t3",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "7c40dacdd7bdcacc20693c49a908d0e2ee46061d6010bd83121c19c0368e92af",
+      "out_gt_md_sha256": "7c40dacdd7bdcacc20693c49a908d0e2ee46061d6010bd83121c19c0368e92af",
+      "transforms": {},
+      "gate_verdict": "TRIVIAL",
+      "exclusion_reason": "",
+      "cohorts": [
+        "tables"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 0.0,
+        "precision": 0.0,
+        "head_recall": 0.0,
+        "tail_recall": 0.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "ft_AVB_2002_page_33_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AVB_2002_page_33_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "f81f3d5302ffcb2f75c7cb0f167c1ce2f7d32ce238bb27a64eb88f5c4ce692b4",
+      "out_gt_md_sha256": "f81f3d5302ffcb2f75c7cb0f167c1ce2f7d32ce238bb27a64eb88f5c4ce692b4",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.02,
+        "precision": 0.967,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AVB_2002_page_33_t1",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AVB_2002_page_33_t1",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "f81f3d5302ffcb2f75c7cb0f167c1ce2f7d32ce238bb27a64eb88f5c4ce692b4",
+      "out_gt_md_sha256": "f81f3d5302ffcb2f75c7cb0f167c1ce2f7d32ce238bb27a64eb88f5c4ce692b4",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.02,
+        "precision": 0.967,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AVY_2005_page_31_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AVY_2005_page_31_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "167c4ddbeceab6c1c71634095430aaa7d24893e0b5c6609a35e34032dbca5174",
+      "out_gt_md_sha256": "167c4ddbeceab6c1c71634095430aaa7d24893e0b5c6609a35e34032dbca5174",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.136,
+        "precision": 0.853,
+        "head_recall": 0.966,
+        "tail_recall": 0.867,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AWK_2012_page_101_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AWK_2012_page_101_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "49a5c16a69700fa802a828a760a57c87a25438cdfe8953862d69502981190365",
+      "out_gt_md_sha256": "49a5c16a69700fa802a828a760a57c87a25438cdfe8953862d69502981190365",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.022,
+        "precision": 0.982,
+        "head_recall": 0.978,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_AXP_2016_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "AXP_2016_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "432716e43e3c1d8c9fed1df7e21a8c8dfb91c691adb78a7523eb90af651db6ba",
+      "out_gt_md_sha256": "432716e43e3c1d8c9fed1df7e21a8c8dfb91c691adb78a7523eb90af651db6ba",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_A_2003_page_19_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "A_2003_page_19_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "9f8e8b9cc985bf876610f07bebe5b18614c201b949cbfce308e762deb4a4ba96",
+      "out_gt_md_sha256": "9f8e8b9cc985bf876610f07bebe5b18614c201b949cbfce308e762deb4a4ba96",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BAC_2004_page_103_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BAC_2004_page_103_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "f5f828e5d10bf8535b7070c5afa78e1cda4e3cb2febbcdbdb6b559596c4f3c96",
+      "out_gt_md_sha256": "f5f828e5d10bf8535b7070c5afa78e1cda4e3cb2febbcdbdb6b559596c4f3c96",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BAX_2012_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BAX_2012_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "a2b5afdd0414e832879c2c02c5ff0fe3a8463ff2614f2983f31ca59f8bbfc919",
+      "out_gt_md_sha256": "a2b5afdd0414e832879c2c02c5ff0fe3a8463ff2614f2983f31ca59f8bbfc919",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BAX_2012_page_100_t1",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BAX_2012_page_100_t1",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "972bdf3b9f5c8ff10fa1a5475d19373151b0e9b0b557fda7aab2f5e4d1dfd781",
+      "out_gt_md_sha256": "972bdf3b9f5c8ff10fa1a5475d19373151b0e9b0b557fda7aab2f5e4d1dfd781",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "core",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor",
+      "pdf_sha256": "2805296d1997a0357ea198e416135b9ed9931af324d694680489c3f337479259",
+      "gt_txt_sha256": "f87f352261e06a4a0d9f359dbd552d6b3867cc3ceaaab613f57e59e651c7e456"
+    },
+    {
+      "id": "ft_BA_2002_page_49_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BA_2002_page_49_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "851acc24412c17b55f927c4363e90935becef5d0d46ec4241119ecf69fab4332",
+      "out_gt_md_sha256": "851acc24412c17b55f927c4363e90935becef5d0d46ec4241119ecf69fab4332",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BBY_2005_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BBY_2005_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "0de09891533758dd3edb54da700f8eb89e40000c6e40be263c6402940a724dd5",
+      "out_gt_md_sha256": "0de09891533758dd3edb54da700f8eb89e40000c6e40be263c6402940a724dd5",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BDX_2009_page_27_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BDX_2009_page_27_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "79255eeeb485469d46bb979719d7f6f30125ac4bf7607575f25cbc8cdbfc2a81",
+      "out_gt_md_sha256": "79255eeeb485469d46bb979719d7f6f30125ac4bf7607575f25cbc8cdbfc2a81",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.333,
+        "precision": 0.766,
+        "head_recall": 0.919,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BEN_2010_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BEN_2010_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "307a6216037e672df10ed63772125242e56af2907cfc6ae58a5e8736ae7c501f",
+      "out_gt_md_sha256": "307a6216037e672df10ed63772125242e56af2907cfc6ae58a5e8736ae7c501f",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "core",
+      "oracle_scores": {
+        "coverage": 1.022,
+        "precision": 1.0,
+        "head_recall": 0.978,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor",
+      "pdf_sha256": "00aadd05170e5e2adc2f9a4de6d11b6ca7cd0c70173ab23788e00eec525bf138",
+      "gt_txt_sha256": "0277bd50dfc2193f5e3caaa0ffb1833bebd8ad9e20fc623437550ce220feff0a"
+    },
+    {
+      "id": "ft_BIIB_2008_page_102_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BIIB_2008_page_102_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "46664287d05f7ec3f3bb73cbb9ec4e91b56b843f8e048771fc3353f71e8c2e64",
+      "out_gt_md_sha256": "46664287d05f7ec3f3bb73cbb9ec4e91b56b843f8e048771fc3353f71e8c2e64",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BKNG_2012_page_109_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BKNG_2012_page_109_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "5c5402b201522fe6fb6647fcd1831966e4a9d963aa2958042596b9e8fa303945",
+      "out_gt_md_sha256": "5c5402b201522fe6fb6647fcd1831966e4a9d963aa2958042596b9e8fa303945",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "core",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 0.992,
+        "head_recall": 0.988,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor",
+      "pdf_sha256": "f9f74bbc55af6cb481a6c83e72c952282e04b6840e884335bf380e6874d7d69a",
+      "gt_txt_sha256": "dcd7c712829cd65d10089670e42dc68d9fe4f6da2c35e03348bfdb175ea2c55e"
+    },
+    {
+      "id": "ft_BKR_2017_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BKR_2017_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "873567ef43a2fab09cf29b9338239a06388b205ba705a994a200246f08d9c34e",
+      "out_gt_md_sha256": "873567ef43a2fab09cf29b9338239a06388b205ba705a994a200246f08d9c34e",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BKR_2017_page_100_t1",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BKR_2017_page_100_t1",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "6c259e3ce1d3a23ca20348fabc93b9cd2901d99cc01c39db2e2d7f3f39630326",
+      "out_gt_md_sha256": "6c259e3ce1d3a23ca20348fabc93b9cd2901d99cc01c39db2e2d7f3f39630326",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BLK_2008_page_19_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BLK_2008_page_19_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "4e947fba2ef90dc6c2f63e7ffb0fa4c66406300c2027544b6a0bc969572798ae",
+      "out_gt_md_sha256": "4e947fba2ef90dc6c2f63e7ffb0fa4c66406300c2027544b6a0bc969572798ae",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.004,
+        "precision": 0.994,
+        "head_recall": 0.993,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BLL_2006_page_108_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BLL_2006_page_108_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "8e79be9afbbf2534db73b1abf749ee4129c8285bd02ac3895bf67616ba4e17dd",
+      "out_gt_md_sha256": "8e79be9afbbf2534db73b1abf749ee4129c8285bd02ac3895bf67616ba4e17dd",
+      "transforms": {},
+      "gate_verdict": "REVIEW",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables"
+      ],
+      "role": "",
+      "size_tier": "",
+      "oracle_scores": {
+        "coverage": 1.537,
+        "precision": 0.612,
+        "head_recall": 0.815,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      }
+    },
+    {
+      "id": "ft_BMY_2003_page_31_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BMY_2003_page_31_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "b8ce1523f1e8e7c8abc557fe51307bad6c2718b44f4e0c12291c0a026f242c88",
+      "out_gt_md_sha256": "b8ce1523f1e8e7c8abc557fe51307bad6c2718b44f4e0c12291c0a026f242c88",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.08,
+        "precision": 0.905,
+        "head_recall": 0.917,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BR_2007_page_101_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BR_2007_page_101_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "e74a7cc2cd96e74269b3a93b68ae81f30ad299c373644d8903c4d4eb614ee911",
+      "out_gt_md_sha256": "e74a7cc2cd96e74269b3a93b68ae81f30ad299c373644d8903c4d4eb614ee911",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BSX_2004_page_37_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BSX_2004_page_37_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "97faad3c66d2871f2ea6f2e1be1084d75801ee626f5e381ac6bbd8b96a588aaf",
+      "out_gt_md_sha256": "97faad3c66d2871f2ea6f2e1be1084d75801ee626f5e381ac6bbd8b96a588aaf",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.105,
+        "precision": 0.933,
+        "head_recall": 0.895,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BWA_2008_page_10_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BWA_2008_page_10_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "692a91304c01b457dc6ec909c268c81b90162e564699704e9b92bcb559587b75",
+      "out_gt_md_sha256": "692a91304c01b457dc6ec909c268c81b90162e564699704e9b92bcb559587b75",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_BXP_2001_page_102_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "BXP_2001_page_102_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "2f1fc7ae0db911abc0edb6f9d62c3d328c9ea17d313e73d603dd74a8ef148ad2",
+      "out_gt_md_sha256": "2f1fc7ae0db911abc0edb6f9d62c3d328c9ea17d313e73d603dd74a8ef148ad2",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 0.984,
+        "head_recall": 0.981,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_CAG_2007_page_101_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "CAG_2007_page_101_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "fb66b95490e4eee7d8590612eaa48e0652ad4f08f8d1f012f7ec691757c78736",
+      "out_gt_md_sha256": "fb66b95490e4eee7d8590612eaa48e0652ad4f08f8d1f012f7ec691757c78736",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_CAH_2007_page_113_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "CAH_2007_page_113_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "e724d476c3637781f97e4e57b036a8f888ee2b9a6b695b087a240024ce3078f9",
+      "out_gt_md_sha256": "e724d476c3637781f97e4e57b036a8f888ee2b9a6b695b087a240024ce3078f9",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.053,
+        "precision": 1.0,
+        "head_recall": 0.947,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_CAT_2017_page_101_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "CAT_2017_page_101_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "dfa6bfb19953c107c8afc7ed0710ebc253a521c5833c1e403d2cf9f6eec45fe5",
+      "out_gt_md_sha256": "dfa6bfb19953c107c8afc7ed0710ebc253a521c5833c1e403d2cf9f6eec45fe5",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_CAT_2017_page_101_t1",
+      "source_dataset": "fintabnet",
+      "upstream_id": "CAT_2017_page_101_t1",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "8eb066d1fe5f82aca8d12292297c9f50f6d535dbd6d60c8d1dee114fbe14d0db",
+      "out_gt_md_sha256": "8eb066d1fe5f82aca8d12292297c9f50f6d535dbd6d60c8d1dee114fbe14d0db",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "core",
+      "oracle_scores": {
+        "coverage": 1.069,
+        "precision": 0.88,
+        "head_recall": 0.929,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor",
+      "pdf_sha256": "875f3eabf90d2a71b8c9cb97a20464be327ee907cf077649be849844e341f250",
+      "gt_txt_sha256": "5cbe1be1e0d0e4118d4da569c421a031c1541c4748ba6111c5b9320b7116af29"
+    },
+    {
+      "id": "ft_CBOE_2015_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "CBOE_2015_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "158bc6c2690c6b34e269006939ec2571a4fa1b96dc20de5a3138a146b9aa487e",
+      "out_gt_md_sha256": "158bc6c2690c6b34e269006939ec2571a4fa1b96dc20de5a3138a146b9aa487e",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 0.889,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_CBRE_2014_page_104_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "CBRE_2014_page_104_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "bd5a043bc54a8716eab15ff8dd8da3aabae771b0c62b1a4f688eceee13d508b0",
+      "out_gt_md_sha256": "bd5a043bc54a8716eab15ff8dd8da3aabae771b0c62b1a4f688eceee13d508b0",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "eval",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_CB_2008_page_102_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "CB_2008_page_102_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "4c3a8bb2675068dee494d318ae44e522e6d952334e14d539773129f645356211",
+      "out_gt_md_sha256": "4c3a8bb2675068dee494d318ae44e522e6d952334e14d539773129f645356211",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "core",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor",
+      "pdf_sha256": "9feab424233142eee037417effdb9dc8bd6048b322068b157f337a57280a40d8",
+      "gt_txt_sha256": "2ca507f6f3b702796b5eff2cea57ca61a32b12fd7dfefa473a1186a07b2c18d6"
+    },
+    {
+      "id": "ft_CCI_2003_page_125_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "CCI_2003_page_125_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "43b19a60738c5771580febf4803bac9f67614735aa544b61e6015a452c1c8436",
+      "out_gt_md_sha256": "43b19a60738c5771580febf4803bac9f67614735aa544b61e6015a452c1c8436",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 2.411,
+        "precision": 0.522,
+        "head_recall": 0.953,
+        "tail_recall": 0.907,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_CCL_2008_page_10_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "CCL_2008_page_10_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "9352648761fa0966b9fce8494b282d1972d81fc1b32d60d387ce00f95b656131",
+      "out_gt_md_sha256": "9352648761fa0966b9fce8494b282d1972d81fc1b32d60d387ce00f95b656131",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
+    },
+    {
+      "id": "ft_CDNS_2006_page_100_t0",
+      "source_dataset": "fintabnet",
+      "upstream_id": "CDNS_2006_page_100_t0",
+      "source_url": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "license": "CDLA-Permissive-2.0",
+      "source_revision": "",
+      "src_gt_sha256": "370126c08560b3c0516658e1736f225f4673e6dffce5c000e123fae29c4506c1",
+      "out_gt_md_sha256": "370126c08560b3c0516658e1736f225f4673e6dffce5c000e123fae29c4506c1",
+      "transforms": {},
+      "gate_verdict": "ACCEPT",
+      "exclusion_reason": "",
+      "cohorts": [
+        "native-clean",
+        "tables",
+        "formula",
+        "multipage-reading-order"
+      ],
+      "role": "tune",
+      "size_tier": "extended",
+      "oracle_scores": {
+        "coverage": 1.0,
+        "precision": 1.0,
+        "head_recall": 1.0,
+        "tail_recall": 1.0,
+        "table_label_support": 1.0,
+        "pages": 2,
+        "empty_pages": 1
+      },
+      "redistribute": "vendor"
     },
     {
       "id": "math0005167",
@@ -75435,7 +79307,7 @@
         "multipage-reading-order"
       ],
       "role": "tune",
-      "size_tier": "core",
+      "size_tier": "extended",
       "oracle_scores": {
         "coverage": 0.962,
         "precision": 0.993,
