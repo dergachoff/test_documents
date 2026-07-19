@@ -1,0 +1,36 @@
+# Licensing
+
+`test_documents` is part of **xberg** (https://github.com/xberg-io/xberg), which is **MIT-licensed,
+public, non-commercial open-source**. Kreuzberg, Inc.'s commercial product lives in a separate repo.
+
+## What the MIT license covers
+
+The repository's MIT `LICENSE` covers **our own work**: the corpus tooling
+(`tools/benchmark-harness/scripts/*`), the `corpus_manifest.json`, this file, `ATTRIBUTIONS.md`, and
+`README.md`. It does **not** relicense third-party dataset content. Each source document and its
+upstream ground truth **retain their own upstream license** (see the table below and
+`ATTRIBUTIONS.md`). Our GFM-normalized ground truth is a derivative work carried under its source's
+license.
+
+## Redistribution policy
+
+Datasets are handled by license class:
+
+- **vendor** — permissively licensed (MIT / Apache-2.0 / CC-BY / CC0 / US public-domain). Source PDFs
+  and ground truth are **committed** into this repo, with attribution in `ATTRIBUTIONS.md`.
+- **reference** — non-commercial (CC-BY-NC), ShareAlike (CC-BY-SA / -NC-SA), or research-only terms.
+  These are **not committed**. `build_corpus.py` fetches them to local staging on demand; they are
+  used only for **non-commercial benchmarking** of this open-source library and are **never
+  redistributed** here. Their manifest entries carry the source URL + license for provenance.
+
+This keeps the public MIT repo free of content it cannot redistribute, while still letting the
+non-commercial benchmark use non-commercial data.
+
+## Sources
+
+| dataset | license | policy |
+|---|---|---|
+| [lazyc/READoc](https://huggingface.co/datasets/lazyc/READoc) | MIT | per-doc |
+| [llamaindex/ParseBench](https://huggingface.co/datasets/llamaindex/ParseBench) | Apache-2.0 | reference |
+
+Vendored sources: 0. Reference-only sources: 1.
