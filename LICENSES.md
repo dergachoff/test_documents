@@ -34,5 +34,8 @@ non-commercial benchmark use non-commercial data.
 | [llamaindex/ParseBench](https://huggingface.co/datasets/llamaindex/ParseBench) | Apache-2.0 | reference |
 | [bsmock/FinTabNet.c](https://huggingface.co/datasets/bsmock/FinTabNet.c) | CDLA-Permissive-2.0 | vendor |
 | [federalregister.gov](https://www.federalregister.gov) | US-PD (17 U.S.C. §105) | vendor |
+| [apache/tika](https://github.com/apache/tika) (WordPerfect) | Apache-2.0 | vendor |
+| [LibreOffice/core](https://github.com/LibreOffice/core) (writerperfect) | MPL-2.0 | vendor |
+| [ross-spencer/opf-format-corpus](https://github.com/ross-spencer/opf-format-corpus) | CC0 | vendor |
 
-Vendored sources: 2. Reference-only sources: 1.
+Vendored sources: 5. Reference-only sources: 1. WordPerfect corpus provenance: `wordperfect/PROVENANCE.md`.
