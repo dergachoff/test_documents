@@ -61,3 +61,10 @@ Vendored WordPerfect-family test files. Per-file provenance (upstream path, revi
 - **License:** CC0 (public-domain dedication; corpus README)
 - **Used here:** `corel_wp6.wpd` (from `TOPOPREC.WPD`).
 - **Modifications:** none to the source file. Ground truth is derived (see `wordperfect/PROVENANCE.md`).
+
+### ImageMagick
+
+- **Source:** https://github.com/ImageMagick/ImageMagick — `PerlMagick/t/input.wpg`
+- **License:** ImageMagick License (an Apache-2.0 derivative; permissive, attribution-only) — https://imagemagick.org/license/
+- **Used here:** `graphic_v2.wpg` (WordPerfect Graphics 2.0).
+- **Modifications:** none to the source file.

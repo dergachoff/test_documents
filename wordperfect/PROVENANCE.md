@@ -21,6 +21,7 @@ structure, so those files are included on purpose.
 | `wp_mac1.wpd` | WordPerfect Mac 1.x | LibreOffice/core | `writerperfect/qa/unit/data/writer/libwpd/pass/WP1.wpd` | `b5c8452` | MPL-2.0 |
 | `wp_mac3.wpd` | WordPerfect Mac 3.5 | LibreOffice/core | `writerperfect/qa/unit/data/writer/libwpd/pass/WP3.wpd` | `b5c8452` | MPL-2.0 |
 | `graphic_v1.wpg` | WordPerfect Graphics 1.0 | LibreOffice/core | `writerperfect/qa/unit/data/draw/libwpg/pass/WPG1.wpg` | `b5c8452` | MPL-2.0 |
+| `graphic_v2.wpg` | WordPerfect Graphics 2.0 | ImageMagick/ImageMagick | `PerlMagick/t/input.wpg` | `7b65dd1` | ImageMagick (Apache-2.0-derivative) |
 | `cve_2015_1760_1.wpd` | malformed (error-path fixture) | LibreOffice/core | `writerperfect/qa/unit/data/writer/libwpd/pass/CVE-2015-1760-1.wpd` | `b5c8452` | MPL-2.0 |
 | `cve_2015_1760_2.wpd` | malformed (error-path fixture) | LibreOffice/core | `writerperfect/qa/unit/data/writer/libwpd/pass/CVE-2015-1760-2.wpd` | `b5c8452` | MPL-2.0 |
 | `cve_2007_1735_1.wpd` | malformed (error-path fixture) | LibreOffice/core | `writerperfect/qa/unit/data/writer/libwpd/pass/CVE-2007-1735-1.wpd` | `b5c8452` | MPL-2.0 |
@@ -34,17 +35,21 @@ redistribute.
 
 ## Gaps (searched, no cleanly-licensed sample found)
 
-These WordPerfect extensions were requested but have no redistributable sample in the sources checked
-(apache/tika, LibreOffice/core, OPF corpus, libwpg, GitHub code search). They are recorded here rather
-than fabricated:
+These WordPerfect extensions were requested but have no *redistributable* genuine sample in the sources
+checked (apache/tika, LibreOffice/core, OPF corpus, libwpg, ImageMagick, govdocs1, telparia/Jason-Scott
+archive, Internet Archive, GitHub code search). Genuine files exist for the templates/macros, but only
+under "All Rights Reserved"; the only openly-licensed hits were synthetic PRONOM/DROID skeleton stubs,
+which are rejected (no fabricated files). Recorded here rather than faked:
 
-- **WPG 2.0** (`.wpg` v2) — only WPG 1.0 is available upstream.
-- **`.wpt`** template — no clean sample located.
-- **`.wpm`** (DOS macro) / **`.wcm`** (Corel/Windows macro) — no clean sample located; both also carry no
-  meaningful extractable text.
+- **`.wpt`** template — real samples exist (e.g. William Shunn's manuscript templates) but are
+  copyrighted "All Rights Reserved"; not vendorable.
+- **`.wcm`** (Corel/Windows macro) — same situation (Shunn, wptoolbox.com — all rights reserved).
+- **`.wpm`** (DOS macro) — no genuine, cleanly-licensed sample located anywhere; both macro formats also
+  carry no meaningful extractable text.
 
-If these turn up later (e.g. a CC0 corpus or a permissively-licensed test suite), add them here with the
-same provenance fields.
+A govdocs1 (CC0) magic-byte scan would catch these if they surfaced (templates/macros share the WPC
+header, file-type byte at offset 9), but they are far rarer than documents there. If a permissively-
+licensed genuine sample turns up later, add it here with the same provenance fields.
 
 ## Ground truth
 

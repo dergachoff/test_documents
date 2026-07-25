@@ -37,5 +37,6 @@ non-commercial benchmark use non-commercial data.
 | [apache/tika](https://github.com/apache/tika) (WordPerfect) | Apache-2.0 | vendor |
 | [LibreOffice/core](https://github.com/LibreOffice/core) (writerperfect) | MPL-2.0 | vendor |
 | [ross-spencer/opf-format-corpus](https://github.com/ross-spencer/opf-format-corpus) | CC0 | vendor |
+| [ImageMagick/ImageMagick](https://github.com/ImageMagick/ImageMagick) | ImageMagick (Apache-2.0-derivative) | vendor |
 
-Vendored sources: 5. Reference-only sources: 1. WordPerfect corpus provenance: `wordperfect/PROVENANCE.md`.
+Vendored sources: 6. Reference-only sources: 1. WordPerfect corpus provenance: `wordperfect/PROVENANCE.md`.
